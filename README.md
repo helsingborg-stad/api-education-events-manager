@@ -40,6 +40,8 @@ Field groups live in `source/php/AcfFields/` and are loaded with
 
 ## Development
 
+Requires PHP 8.2 or newer and WPService 3.
+
 ```sh
 composer install
 composer test
