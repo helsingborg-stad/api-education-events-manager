@@ -261,7 +261,7 @@ class TaxonomyTest extends TestCase
                 return true;
             }
 
-            public function termExists(int|string $term, string $taxonomy = '', int $parentTerm = null): mixed
+            public function termExists(int|string $term, string $taxonomy = '', ?int $parentTerm = null): mixed
             {
                 $this->termExistsCalls++;
                 return in_array($term, $this->existingTerms, true) ? ['term_id' => 1] : null;
