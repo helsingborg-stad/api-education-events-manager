@@ -55,5 +55,6 @@ $app->loadPluginTextDomain();
 $app->setupAcfExportManager();
 $app->disableGutenbergEditor();
 $app->setupOfferingTypeConditionalFields();
+$app->hideConditionalFieldsInRest();
 $app->setupPostTypes();
 $app->setupTaxonomies();

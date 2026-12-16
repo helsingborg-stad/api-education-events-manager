@@ -38,6 +38,12 @@ class App
         $this->hooksRegistrar->register($offeringTypeConditionalFields);
     }
 
+    public function hideConditionalFieldsInRest(): void
+    {
+        $hideConditionalFieldsInRest = new \InternalEventsManager\Modifiers\HideConditionalFieldsInRest($this->wpService, $this->appConfig->getOfferingPostType());
+        $this->hooksRegistrar->register($hideConditionalFieldsInRest);
+    }
+
     public function setupPostTypes(): void
     {
         $offeringPostType = new \InternalEventsManager\PostTypes\Offering($this->wpService, $this->appConfig->getOfferingPostType());
