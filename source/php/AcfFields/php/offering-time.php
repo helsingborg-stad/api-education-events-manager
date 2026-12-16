@@ -6,6 +6,30 @@ if (function_exists('acf_add_local_field_group')) {
         'title' => __('Time', 'api-internal-events-manager'),
         'fields' => array(
             0 => array(
+                'key' => 'field_iem_offeringType',
+                'label' => __('Offering type', 'api-internal-events-manager'),
+                'name' => 'offeringType',
+                'aria-label' => '',
+                'type' => 'taxonomy',
+                'instructions' => __('Upcoming dates: fixed dates with registration. On demand: no fixed dates, booked per school or class.', 'api-internal-events-manager'),
+                'required' => 1,
+                'conditional_logic' => 0,
+                'wrapper' => array(
+                    'width' => '',
+                    'class' => '',
+                    'id' => '',
+                ),
+                'taxonomy' => 'offering-type',
+                'add_term' => 0,
+                'save_terms' => 1,
+                'load_terms' => 1,
+                'return_format' => 'id',
+                'field_type' => 'radio',
+                'allow_null' => 0,
+                'multiple' => 0,
+                'bidirectional' => 0,
+            ),
+            1 => array(
                 'key' => 'field_iem_fixedDatesHeading',
                 'label' => '',
                 'name' => '',
@@ -23,7 +47,7 @@ if (function_exists('acf_add_local_field_group')) {
                 'new_lines' => '',
                 'esc_html' => 0,
             ),
-            1 => array(
+            2 => array(
                 'key' => 'field_iem_occasions',
                 'label' => __('Dates and times', 'api-internal-events-manager'),
                 'name' => 'occasions',
@@ -123,7 +147,7 @@ if (function_exists('acf_add_local_field_group')) {
                     ),
                 ),
             ),
-            2 => array(
+            3 => array(
                 'key' => 'field_iem_noFixedDatesHeading',
                 'label' => '',
                 'name' => '',
@@ -141,7 +165,7 @@ if (function_exists('acf_add_local_field_group')) {
                 'new_lines' => '',
                 'esc_html' => 0,
             ),
-            3 => array(
+            4 => array(
                 'key' => 'field_iem_availabilityText',
                 'label' => __('Availability', 'api-internal-events-manager'),
                 'name' => 'availabilityText',
@@ -161,7 +185,7 @@ if (function_exists('acf_add_local_field_group')) {
                 'prepend' => '',
                 'append' => '',
             ),
-            4 => array(
+            5 => array(
                 'key' => 'field_iem_availableFrom',
                 'label' => __('Runs from', 'api-internal-events-manager'),
                 'name' => 'availableFrom',
@@ -179,7 +203,7 @@ if (function_exists('acf_add_local_field_group')) {
                 'return_format' => 'Y-m-d',
                 'first_day' => 1,
             ),
-            5 => array(
+            6 => array(
                 'key' => 'field_iem_availableUntil',
                 'label' => __('Runs until', 'api-internal-events-manager'),
                 'name' => 'availableUntil',
@@ -197,7 +221,7 @@ if (function_exists('acf_add_local_field_group')) {
                 'return_format' => 'Y-m-d',
                 'first_day' => 1,
             ),
-            6 => array(
+            7 => array(
                 'key' => 'field_iem_bookableFrom',
                 'label' => __('Bookable from', 'api-internal-events-manager'),
                 'name' => 'bookableFrom',
@@ -215,7 +239,7 @@ if (function_exists('acf_add_local_field_group')) {
                 'return_format' => 'Y-m-d',
                 'first_day' => 1,
             ),
-            7 => array(
+            8 => array(
                 'key' => 'field_iem_bookableUntil',
                 'label' => __('Bookable until', 'api-internal-events-manager'),
                 'name' => 'bookableUntil',
@@ -233,6 +257,8 @@ if (function_exists('acf_add_local_field_group')) {
                 'return_format' => 'Y-m-d',
                 'first_day' => 1,
             ),
+        ),
+        'location' => array(
         ),
         'location' => array(
             0 => array(

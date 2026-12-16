@@ -40,7 +40,7 @@ msgid "https://github.com/helsingborg-stad"
 msgstr ""
 
 #: source/php/AcfFields/php/offering-filters.php:6
-msgid "Type & audience"
+msgid "Organizer & audience"
 msgstr ""
 
 #: source/php/AcfFields/php/offering-filters.php:10

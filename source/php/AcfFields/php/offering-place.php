@@ -75,6 +75,11 @@ if (function_exists('acf_add_local_field_group')) {
                             'operator' => '!=',
                             'value' => 'online',
                         ),
+                        1 => array(
+                            'field' => 'field_iem_locationType',
+                            'operator' => '==',
+                            'value' => 'venue',
+                        ),
                     ),
                 ),
                 'wrapper' => array(

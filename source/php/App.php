@@ -32,6 +32,12 @@ class App
         $this->hooksRegistrar->register($disableGutenbergEditor);
     }
 
+    public function setupOfferingTypeConditionalFields(): void
+    {
+        $offeringTypeConditionalFields = new \InternalEventsManager\Modifiers\OfferingTypeConditionalFields($this->wpService);
+        $this->hooksRegistrar->register($offeringTypeConditionalFields);
+    }
+
     public function setupPostTypes(): void
     {
         $offeringPostType = new \InternalEventsManager\PostTypes\Offering($this->wpService, $this->appConfig->getOfferingPostType());

@@ -3,33 +3,9 @@
 if (function_exists('acf_add_local_field_group')) {
     acf_add_local_field_group(array(
         'key' => 'group_iem_filters',
-        'title' => __('Type & audience', 'api-internal-events-manager'),
+        'title' => __('Organizer & audience', 'api-internal-events-manager'),
         'fields' => array(
             0 => array(
-                'key' => 'field_iem_offeringType',
-                'label' => __('Offering type', 'api-internal-events-manager'),
-                'name' => 'offeringType',
-                'aria-label' => '',
-                'type' => 'taxonomy',
-                'instructions' => __('Upcoming dates: fixed dates with registration. On demand: no fixed dates, booked per school or class.', 'api-internal-events-manager'),
-                'required' => 1,
-                'conditional_logic' => 0,
-                'wrapper' => array(
-                    'width' => '',
-                    'class' => '',
-                    'id' => '',
-                ),
-                'taxonomy' => 'offering-type',
-                'add_term' => 0,
-                'save_terms' => 1,
-                'load_terms' => 1,
-                'return_format' => 'id',
-                'field_type' => 'radio',
-                'allow_null' => 0,
-                'multiple' => 0,
-                'bidirectional' => 0,
-            ),
-            1 => array(
                 'key' => 'field_iem_organization',
                 'label' => __('Organizers', 'api-internal-events-manager'),
                 'name' => 'organization',
@@ -53,7 +29,7 @@ if (function_exists('acf_add_local_field_group')) {
                 'multiple' => 0,
                 'bidirectional' => 0,
             ),
-            2 => array(
+            1 => array(
                 'key' => 'field_iem_schoolForm',
                 'label' => __('Target groups', 'api-internal-events-manager'),
                 'name' => 'schoolForm',
@@ -77,7 +53,7 @@ if (function_exists('acf_add_local_field_group')) {
                 'multiple' => 0,
                 'bidirectional' => 0,
             ),
-            3 => array(
+            2 => array(
                 'key' => 'field_iem_audienceNote',
                 'label' => __('Target group, comment', 'api-internal-events-manager'),
                 'name' => 'audienceNote',
@@ -97,7 +73,7 @@ if (function_exists('acf_add_local_field_group')) {
                 'prepend' => '',
                 'append' => '',
             ),
-            4 => array(
+            3 => array(
                 'key' => 'field_iem_staffRole',
                 'label' => __('Staff roles', 'api-internal-events-manager'),
                 'name' => 'staffRole',
@@ -121,7 +97,7 @@ if (function_exists('acf_add_local_field_group')) {
                 'multiple' => 0,
                 'bidirectional' => 0,
             ),
-            5 => array(
+            4 => array(
                 'key' => 'field_iem_participants',
                 'label' => __('Participants', 'api-internal-events-manager'),
                 'name' => 'participants',
@@ -145,7 +121,7 @@ if (function_exists('acf_add_local_field_group')) {
                 'multiple' => 0,
                 'bidirectional' => 0,
             ),
-            6 => array(
+            5 => array(
                 'key' => 'field_iem_subject',
                 'label' => __('Subjects and areas', 'api-internal-events-manager'),
                 'name' => 'subject',
@@ -169,7 +145,7 @@ if (function_exists('acf_add_local_field_group')) {
                 'multiple' => 0,
                 'bidirectional' => 0,
             ),
-            7 => array(
+            6 => array(
                 'key' => 'field_iem_label',
                 'label' => __('Labels', 'api-internal-events-manager'),
                 'name' => 'label',
@@ -193,6 +169,8 @@ if (function_exists('acf_add_local_field_group')) {
                 'multiple' => 0,
                 'bidirectional' => 0,
             ),
+        ),
+        'location' => array(
         ),
         'location' => array(
             0 => array(

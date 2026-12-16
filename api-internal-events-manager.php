@@ -54,5 +54,6 @@ $app = new App(
 $app->loadPluginTextDomain();
 $app->setupAcfExportManager();
 $app->disableGutenbergEditor();
+$app->setupOfferingTypeConditionalFields();
 $app->setupPostTypes();
 $app->setupTaxonomies();

@@ -4,6 +4,30 @@
         "title": "Time",
         "fields": [
             {
+                "key": "field_iem_offeringType",
+                "label": "Offering type",
+                "name": "offeringType",
+                "aria-label": "",
+                "type": "taxonomy",
+                "instructions": "Upcoming dates: fixed dates with registration. On demand: no fixed dates, booked per school or class.",
+                "required": 1,
+                "conditional_logic": 0,
+                "wrapper": {
+                    "width": "",
+                    "class": "",
+                    "id": ""
+                },
+                "taxonomy": "offering-type",
+                "add_term": 0,
+                "save_terms": 1,
+                "load_terms": 1,
+                "return_format": "id",
+                "field_type": "radio",
+                "allow_null": 0,
+                "multiple": 0,
+                "bidirectional": 0
+            },
+            {
                 "key": "field_iem_fixedDatesHeading",
                 "label": "",
                 "name": "",

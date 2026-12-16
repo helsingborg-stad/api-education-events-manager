@@ -72,6 +72,11 @@
                             "field": "field_iem_attendancemode",
                             "operator": "!=",
                             "value": "online"
+                        },
+                        {
+                            "field": "field_iem_locationType",
+                            "operator": "==",
+                            "value": "venue"
                         }
                     ]
                 ],

@@ -39,8 +39,8 @@ msgid "https://github.com/helsingborg-stad"
 msgstr ""
 
 #: source/php/AcfFields/php/offering-filters.php:6
-msgid "Type & audience"
-msgstr "Typ och målgrupp"
+msgid "Organizer & audience"
+msgstr "Arrangör och målgrupp"
 
 #: source/php/AcfFields/php/offering-filters.php:10
 #: source/php/Taxonomies/OfferingType.php:31
