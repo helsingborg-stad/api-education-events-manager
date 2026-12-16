@@ -44,6 +44,12 @@ class App
         $this->hooksRegistrar->register($hideConditionalFieldsInRest);
     }
 
+    public function formatRestOutput(): void
+    {
+        $formatRestOutput = new \InternalEventsManager\Modifiers\FormatRestOutput($this->wpService, $this->appConfig->getOfferingPostType());
+        $this->hooksRegistrar->register($formatRestOutput);
+    }
+
     public function setupPostTypes(): void
     {
         $offeringPostType = new \InternalEventsManager\PostTypes\Offering($this->wpService, $this->appConfig->getOfferingPostType());

@@ -56,5 +56,6 @@ $app->setupAcfExportManager();
 $app->disableGutenbergEditor();
 $app->setupOfferingTypeConditionalFields();
 $app->hideConditionalFieldsInRest();
+$app->formatRestOutput();
 $app->setupPostTypes();
 $app->setupTaxonomies();

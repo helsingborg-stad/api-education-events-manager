@@ -24,16 +24,27 @@ filters on taxonomies out of the box, e.g. `/wp/v2/offerings?school-form=12&subj
 | `label`         | E.g. digital, limited number of seats        |
 | `organization`  | Organizers                                   |
 
-The remaining data are ACF fields, returned under `acf` in the REST response
-(add `acf_format=standard` for formatted dates and term objects):
+The remaining data are ACF fields, returned under `acf` in the REST response.
+The response is shaped to be read without the form at hand:
 
-- **Presentation:** `images`, `video`, `url`
-- **Place:** `attendancemode` (`offline`, `online`, `mixed`), `locationType`, `locationName`, `locationAddress`, `onlineAttendenceUrl`
-- **Time:** `occasions` (`date`, `startTime`, `endTime`, `description`), `availabilityText`, `availableFrom`, `availableUntil` (when the offering runs), `bookableFrom`, `bookableUntil` (when it can be booked; empty means while it runs)
-- **Registration:** `registrationDeadlines`, `registrationMethod`, `registrationUrl`, `registrationEmail`, `registrationInfo`
-- **Price:** `isFree`, `pricesList` (`price`, `unit`, optional `priceLabel`), `priceInfo`
+- Fields are named after what they hold, e.g. `targetGroups` rather than the stored `schoolForm`.
+- Terms are objects with `id`, `slug` and `name`, in the order they were chosen. `offeringType` is a single object.
+- Images are objects with `id`, `url` and `alt`.
+- Select values get their label next to them, e.g. `unit` and `unitLabel`.
+- Empty values are `null`, and so are fields the form hides, e.g. occasions on an offering on demand.
+- Only the plugin's own fields are included.
 
-Fields that also exist in [api-event-manager](https://github.com/helsingborg-stad/api-event-manager) use the same names (`url`, `images`, `attendancemode`, `locationName`, `locationAddress`, `onlineAttendenceUrl`, `occasions`, `pricesList`), so the event mappers in schema.org-transformer can be reused.
+| Group | Fields in the response |
+| --- | --- |
+| Organizer & audience | `organizers`, `targetGroups`, `targetGroupComment`, `staffRoles`, `participants`, `subjects`, `labels` |
+| Presentation | `images`, `video`, `externalUrl` |
+| Place | `attendanceMode` (`offline`, `online`, `mixed`), `locationType` (`venue`, `school`), `locationName`, `locationAddress` (`address`, `lat`, `lng`), `onlineUrl` |
+| Time | `offeringType`. Upcoming dates: `occasions` (`date`, `startTime`, `endTime`, `description`), `registrationDeadlines` (`date`, `appliesTo`). On demand: `availabilityText`, `runsFrom`, `runsUntil`, `bookableFrom`, `bookableUntil` (bookable until takes the place of a registration deadline) |
+| Registration | `registrationMethod` (`link`, `email`), `registrationUrl`, `registrationEmail`, `registrationInfo` |
+| Price | `isFree`, `prices` (`price`, `unit`, `unitLabel`, `priceLabel`), `priceInfo` |
+
+Dates are given as stored by ACF (`Ymd`). Writing through the REST API uses
+the stored field names (`schoolForm`, `pricesList` …), see the field groups.
 
 Field groups live in `source/php/AcfFields/` and are loaded with
 [acf-export-manager](https://github.com/helsingborg-stad/acf-export-manager).
