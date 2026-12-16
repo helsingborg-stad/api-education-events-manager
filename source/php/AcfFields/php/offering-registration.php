@@ -6,70 +6,6 @@ if (function_exists('acf_add_local_field_group')) {
         'title' => __('Registration', 'api-internal-events-manager'),
         'fields' => array(
             0 => array(
-                'key' => 'field_iem_registrationDeadlines',
-                'label' => __('Last day of registration', 'api-internal-events-manager'),
-                'name' => 'registrationDeadlines',
-                'aria-label' => '',
-                'type' => 'repeater',
-                'instructions' => __('Add more than one row when there are several booking periods.', 'api-internal-events-manager'),
-                'required' => 0,
-                'conditional_logic' => 0,
-                'wrapper' => array(
-                    'width' => '',
-                    'class' => '',
-                    'id' => '',
-                ),
-                'layout' => 'table',
-                'pagination' => 0,
-                'min' => 0,
-                'max' => 0,
-                'collapsed' => '',
-                'button_label' => __('Add deadline', 'api-internal-events-manager'),
-                'rows_per_page' => 20,
-                'sub_fields' => array(
-                    0 => array(
-                        'key' => 'field_iem_deadlineDate',
-                        'label' => __('Date', 'api-internal-events-manager'),
-                        'name' => 'date',
-                        'aria-label' => '',
-                        'type' => 'date_picker',
-                        'instructions' => '',
-                        'required' => 1,
-                        'conditional_logic' => 0,
-                        'wrapper' => array(
-                            'width' => '',
-                            'class' => '',
-                            'id' => '',
-                        ),
-                        'display_format' => 'Y-m-d',
-                        'return_format' => 'Y-m-d',
-                        'first_day' => 1,
-                        'parent_repeater' => 'field_iem_registrationDeadlines',
-                    ),
-                    1 => array(
-                        'key' => 'field_iem_deadlineLabel',
-                        'label' => __('Applies to', 'api-internal-events-manager'),
-                        'name' => 'deadlineLabel',
-                        'aria-label' => '',
-                        'type' => 'text',
-                        'instructions' => '',
-                        'required' => 0,
-                        'conditional_logic' => 0,
-                        'wrapper' => array(
-                            'width' => '',
-                            'class' => '',
-                            'id' => '',
-                        ),
-                        'default_value' => '',
-                        'maxlength' => '',
-                        'placeholder' => __('E.g. Autumn term 2026', 'api-internal-events-manager'),
-                        'prepend' => '',
-                        'append' => '',
-                        'parent_repeater' => 'field_iem_registrationDeadlines',
-                    ),
-                ),
-            ),
-            1 => array(
                 'key' => 'field_iem_registrationMethod',
                 'label' => __('Registration method', 'api-internal-events-manager'),
                 'name' => 'registrationMethod',
@@ -93,7 +29,7 @@ if (function_exists('acf_add_local_field_group')) {
                 'allow_null' => 0,
                 'layout' => 'horizontal',
             ),
-            2 => array(
+            1 => array(
                 'key' => 'field_iem_registrationUrl',
                 'label' => __('Registration link', 'api-internal-events-manager'),
                 'name' => 'registrationUrl',
@@ -118,7 +54,7 @@ if (function_exists('acf_add_local_field_group')) {
                 'default_value' => '',
                 'placeholder' => __('https://', 'api-internal-events-manager'),
             ),
-            3 => array(
+            2 => array(
                 'key' => 'field_iem_registrationEmail',
                 'label' => __('Registration email', 'api-internal-events-manager'),
                 'name' => 'registrationEmail',
@@ -145,7 +81,7 @@ if (function_exists('acf_add_local_field_group')) {
                 'prepend' => '',
                 'append' => '',
             ),
-            4 => array(
+            3 => array(
                 'key' => 'field_iem_registrationInfo',
                 'label' => __('Registration info', 'api-internal-events-manager'),
                 'name' => 'registrationInfo',
@@ -165,6 +101,8 @@ if (function_exists('acf_add_local_field_group')) {
                 'placeholder' => '',
                 'new_lines' => '',
             ),
+        ),
+        'location' => array(
         ),
         'location' => array(
             0 => array(

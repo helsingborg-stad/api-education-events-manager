@@ -62,7 +62,7 @@ class OfferingTypeConditionalFieldsTest extends TestCase
 
         static::assertArrayHasKey('acf/load_field/key=field_iem_occasions', $wpService->addedFilters);
         static::assertArrayHasKey('acf/load_field/key=field_iem_availabilityText', $wpService->addedFilters);
-        static::assertCount(8, $wpService->addedFilters);
+        static::assertCount(9, $wpService->addedFilters);
     }
 
     private static function createWpService(array $termIds): AddFilter&GetTermBy

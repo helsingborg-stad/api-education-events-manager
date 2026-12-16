@@ -148,6 +148,70 @@ if (function_exists('acf_add_local_field_group')) {
                 ),
             ),
             3 => array(
+                'key' => 'field_iem_registrationDeadlines',
+                'label' => __('Last day of registration', 'api-internal-events-manager'),
+                'name' => 'registrationDeadlines',
+                'aria-label' => '',
+                'type' => 'repeater',
+                'instructions' => __('Add more than one row when there are several booking periods.', 'api-internal-events-manager'),
+                'required' => 0,
+                'conditional_logic' => 0,
+                'wrapper' => array(
+                    'width' => '',
+                    'class' => '',
+                    'id' => '',
+                ),
+                'layout' => 'table',
+                'pagination' => 0,
+                'min' => 0,
+                'max' => 0,
+                'collapsed' => '',
+                'button_label' => __('Add deadline', 'api-internal-events-manager'),
+                'rows_per_page' => 20,
+                'sub_fields' => array(
+                    0 => array(
+                        'key' => 'field_iem_deadlineDate',
+                        'label' => __('Date', 'api-internal-events-manager'),
+                        'name' => 'date',
+                        'aria-label' => '',
+                        'type' => 'date_picker',
+                        'instructions' => '',
+                        'required' => 1,
+                        'conditional_logic' => 0,
+                        'wrapper' => array(
+                            'width' => '',
+                            'class' => '',
+                            'id' => '',
+                        ),
+                        'display_format' => 'Y-m-d',
+                        'return_format' => 'Y-m-d',
+                        'first_day' => 1,
+                        'parent_repeater' => 'field_iem_registrationDeadlines',
+                    ),
+                    1 => array(
+                        'key' => 'field_iem_deadlineLabel',
+                        'label' => __('Applies to', 'api-internal-events-manager'),
+                        'name' => 'deadlineLabel',
+                        'aria-label' => '',
+                        'type' => 'text',
+                        'instructions' => '',
+                        'required' => 0,
+                        'conditional_logic' => 0,
+                        'wrapper' => array(
+                            'width' => '',
+                            'class' => '',
+                            'id' => '',
+                        ),
+                        'default_value' => '',
+                        'maxlength' => '',
+                        'placeholder' => __('E.g. Autumn term 2026', 'api-internal-events-manager'),
+                        'prepend' => '',
+                        'append' => '',
+                        'parent_repeater' => 'field_iem_registrationDeadlines',
+                    ),
+                ),
+            ),
+            4 => array(
                 'key' => 'field_iem_noFixedDatesHeading',
                 'label' => '',
                 'name' => '',
@@ -165,7 +229,7 @@ if (function_exists('acf_add_local_field_group')) {
                 'new_lines' => '',
                 'esc_html' => 0,
             ),
-            4 => array(
+            5 => array(
                 'key' => 'field_iem_availabilityText',
                 'label' => __('Availability', 'api-internal-events-manager'),
                 'name' => 'availabilityText',
@@ -185,7 +249,7 @@ if (function_exists('acf_add_local_field_group')) {
                 'prepend' => '',
                 'append' => '',
             ),
-            5 => array(
+            6 => array(
                 'key' => 'field_iem_availableFrom',
                 'label' => __('Runs from', 'api-internal-events-manager'),
                 'name' => 'availableFrom',
@@ -203,7 +267,7 @@ if (function_exists('acf_add_local_field_group')) {
                 'return_format' => 'Y-m-d',
                 'first_day' => 1,
             ),
-            6 => array(
+            7 => array(
                 'key' => 'field_iem_availableUntil',
                 'label' => __('Runs until', 'api-internal-events-manager'),
                 'name' => 'availableUntil',
@@ -221,7 +285,7 @@ if (function_exists('acf_add_local_field_group')) {
                 'return_format' => 'Y-m-d',
                 'first_day' => 1,
             ),
-            7 => array(
+            8 => array(
                 'key' => 'field_iem_bookableFrom',
                 'label' => __('Bookable from', 'api-internal-events-manager'),
                 'name' => 'bookableFrom',
@@ -239,7 +303,7 @@ if (function_exists('acf_add_local_field_group')) {
                 'return_format' => 'Y-m-d',
                 'first_day' => 1,
             ),
-            8 => array(
+            9 => array(
                 'key' => 'field_iem_bookableUntil',
                 'label' => __('Bookable until', 'api-internal-events-manager'),
                 'name' => 'bookableUntil',
@@ -257,6 +321,10 @@ if (function_exists('acf_add_local_field_group')) {
                 'return_format' => 'Y-m-d',
                 'first_day' => 1,
             ),
+        ),
+        'location' => array(
+        ),
+        'location' => array(
         ),
         'location' => array(
         ),

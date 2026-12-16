@@ -9,8 +9,9 @@ use WpService\Contracts\GetTermBy;
 /**
  * Shows the time fields that belong to the chosen offering type.
  *
- * Occasions belong to offerings with upcoming dates, availability and
- * bookable periods to offerings booked on demand. The condition needs the
+ * Occasions and registration deadlines belong to offerings with upcoming
+ * dates, availability and bookable periods to offerings booked on demand,
+ * where "bookable until" takes the place of a registration deadline. The condition needs the
  * term id, which differs between sites, so it is looked up by slug when the
  * field loads. Without a chosen type every field is shown.
  */
@@ -22,6 +23,7 @@ class OfferingTypeConditionalFields implements Hookable
         'on-demand' => [
             'field_iem_fixedDatesHeading',
             'field_iem_occasions',
+            'field_iem_registrationDeadlines',
         ],
         'scheduled' => [
             'field_iem_noFixedDatesHeading',
