@@ -2,14 +2,14 @@
 # This file is distributed under the MIT.
 msgid ""
 msgstr ""
-"Project-Id-Version: Internal Events Manager 0.1.5\n"
+"Project-Id-Version: Internal Events Manager 2.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/api-internal-events-manager\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-11T13:09:05+00:00\n"
+"POT-Creation-Date: 2026-12-17T14:49:37+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: api-internal-events-manager\n"
@@ -44,61 +44,52 @@ msgid "Organizer & audience"
 msgstr ""
 
 #: source/php/AcfFields/php/offering-filters.php:10
-#: source/php/Taxonomies/OfferingType.php:31
-msgid "Offering type"
-msgstr ""
-
-#: source/php/AcfFields/php/offering-filters.php:14
-msgid "Upcoming dates: fixed dates with registration. On demand: no fixed dates, booked per school or class."
-msgstr ""
-
-#: source/php/AcfFields/php/offering-filters.php:34
 #: source/php/Taxonomies/Organization.php:36
 msgid "Organizers"
 msgstr ""
 
-#: source/php/AcfFields/php/offering-filters.php:58
+#: source/php/AcfFields/php/offering-filters.php:34
 #: source/php/Taxonomies/SchoolForm.php:36
 msgid "Target groups"
 msgstr ""
 
-#: source/php/AcfFields/php/offering-filters.php:62
+#: source/php/AcfFields/php/offering-filters.php:38
 msgid "Adapted compulsory school and adapted upper secondary school are included in each stage."
 msgstr ""
 
-#: source/php/AcfFields/php/offering-filters.php:82
+#: source/php/AcfFields/php/offering-filters.php:58
 msgid "Target group, comment"
 msgstr ""
 
-#: source/php/AcfFields/php/offering-filters.php:86
+#: source/php/AcfFields/php/offering-filters.php:62
 msgid "Narrows down within the selected target groups. It does not replace them."
 msgstr ""
 
-#: source/php/AcfFields/php/offering-filters.php:96
+#: source/php/AcfFields/php/offering-filters.php:72
 msgid "E.g. Only for grade 3"
 msgstr ""
 
-#: source/php/AcfFields/php/offering-filters.php:102
+#: source/php/AcfFields/php/offering-filters.php:78
 #: source/php/Taxonomies/StaffRole.php:36
 msgid "Staff roles"
 msgstr ""
 
-#: source/php/AcfFields/php/offering-filters.php:126
+#: source/php/AcfFields/php/offering-filters.php:102
 #: source/php/Taxonomies/Participants.php:31
 #: source/php/Taxonomies/Participants.php:36
 msgid "Participants"
 msgstr ""
 
-#: source/php/AcfFields/php/offering-filters.php:130
+#: source/php/AcfFields/php/offering-filters.php:106
 msgid "Does the offering involve students?"
 msgstr ""
 
-#: source/php/AcfFields/php/offering-filters.php:150
+#: source/php/AcfFields/php/offering-filters.php:126
 #: source/php/Taxonomies/Subject.php:36
 msgid "Subjects and areas"
 msgstr ""
 
-#: source/php/AcfFields/php/offering-filters.php:174
+#: source/php/AcfFields/php/offering-filters.php:150
 #: source/php/Taxonomies/Label.php:36
 msgid "Labels"
 msgstr ""
@@ -144,26 +135,26 @@ msgid "Location name"
 msgstr ""
 
 #: source/php/AcfFields/php/offering-place.php:69
-#: source/php/AcfFields/php/offering-place.php:97
+#: source/php/AcfFields/php/offering-place.php:102
 msgid "Only filled in if the offering takes place at a venue."
 msgstr ""
 
-#: source/php/AcfFields/php/offering-place.php:87
+#: source/php/AcfFields/php/offering-place.php:92
 msgid "E.g. Pedagogiskt center"
 msgstr ""
 
-#: source/php/AcfFields/php/offering-place.php:93
+#: source/php/AcfFields/php/offering-place.php:98
 msgid "Address"
 msgstr ""
 
-#: source/php/AcfFields/php/offering-place.php:125
+#: source/php/AcfFields/php/offering-place.php:130
 msgid "Online link"
 msgstr ""
 
-#: source/php/AcfFields/php/offering-place.php:146
+#: source/php/AcfFields/php/offering-place.php:151
 #: source/php/AcfFields/php/offering-presentation.php:51
 #: source/php/AcfFields/php/offering-presentation.php:68
-#: source/php/AcfFields/php/offering-registration.php:119
+#: source/php/AcfFields/php/offering-registration.php:55
 msgid "https://"
 msgstr ""
 
@@ -257,59 +248,34 @@ msgid "Registration"
 msgstr ""
 
 #: source/php/AcfFields/php/offering-registration.php:10
-msgid "Last day of registration"
-msgstr ""
-
-#: source/php/AcfFields/php/offering-registration.php:14
-msgid "Add more than one row when there are several booking periods."
-msgstr ""
-
-#: source/php/AcfFields/php/offering-registration.php:27
-msgid "Add deadline"
-msgstr ""
-
-#: source/php/AcfFields/php/offering-registration.php:32
-#: source/php/AcfFields/php/offering-time.php:50
-msgid "Date"
-msgstr ""
-
-#: source/php/AcfFields/php/offering-registration.php:51
-msgid "Applies to"
-msgstr ""
-
-#: source/php/AcfFields/php/offering-registration.php:65
-msgid "E.g. Autumn term 2026"
-msgstr ""
-
-#: source/php/AcfFields/php/offering-registration.php:74
 msgid "Registration method"
 msgstr ""
 
-#: source/php/AcfFields/php/offering-registration.php:87
+#: source/php/AcfFields/php/offering-registration.php:23
 msgid "Link"
 msgstr ""
 
-#: source/php/AcfFields/php/offering-registration.php:88
+#: source/php/AcfFields/php/offering-registration.php:24
 msgid "Email"
 msgstr ""
 
-#: source/php/AcfFields/php/offering-registration.php:89
+#: source/php/AcfFields/php/offering-registration.php:25
 msgid "No registration"
 msgstr ""
 
-#: source/php/AcfFields/php/offering-registration.php:98
+#: source/php/AcfFields/php/offering-registration.php:34
 msgid "Registration link"
 msgstr ""
 
-#: source/php/AcfFields/php/offering-registration.php:123
+#: source/php/AcfFields/php/offering-registration.php:59
 msgid "Registration email"
 msgstr ""
 
-#: source/php/AcfFields/php/offering-registration.php:150
+#: source/php/AcfFields/php/offering-registration.php:86
 msgid "Registration info"
 msgstr ""
 
-#: source/php/AcfFields/php/offering-registration.php:154
+#: source/php/AcfFields/php/offering-registration.php:90
 msgid "E.g. \"The principal orders via email\"."
 msgstr ""
 
@@ -317,72 +283,89 @@ msgstr ""
 msgid "Time"
 msgstr ""
 
-#: source/php/AcfFields/php/offering-time.php:22
+#: source/php/AcfFields/php/offering-time.php:10
+#: source/php/Taxonomies/OfferingType.php:31
+msgid "Offering type"
+msgstr ""
+
+#: source/php/AcfFields/php/offering-time.php:14
+msgid "Upcoming dates: fixed dates with registration. On demand: no fixed dates, booked per school or class."
+msgstr ""
+
+#: source/php/AcfFields/php/offering-time.php:46
 msgid "Offerings with fixed dates"
 msgstr ""
 
-#: source/php/AcfFields/php/offering-time.php:28
+#: source/php/AcfFields/php/offering-time.php:52
 msgid "Dates and times"
 msgstr ""
 
-#: source/php/AcfFields/php/offering-time.php:45
+#: source/php/AcfFields/php/offering-time.php:69
 msgid "Add date"
 msgstr ""
 
-#: source/php/AcfFields/php/offering-time.php:69
+#: source/php/AcfFields/php/offering-time.php:74
+msgid "Date"
+msgstr ""
+
+#: source/php/AcfFields/php/offering-time.php:93
 msgid "Start time"
 msgstr ""
 
-#: source/php/AcfFields/php/offering-time.php:87
+#: source/php/AcfFields/php/offering-time.php:111
 msgid "End time"
 msgstr ""
 
-#: source/php/AcfFields/php/offering-time.php:105
+#: source/php/AcfFields/php/offering-time.php:129
 msgid "Note"
 msgstr ""
 
-#: source/php/AcfFields/php/offering-time.php:119
+#: source/php/AcfFields/php/offering-time.php:143
 msgid "E.g. Session 1"
 msgstr ""
 
-#: source/php/AcfFields/php/offering-time.php:140
+#: source/php/AcfFields/php/offering-time.php:152
+msgid "Last day of registration"
+msgstr ""
+
+#: source/php/AcfFields/php/offering-time.php:182
 msgid "Offerings without fixed dates"
 msgstr ""
 
-#: source/php/AcfFields/php/offering-time.php:146
+#: source/php/AcfFields/php/offering-time.php:188
 msgid "Availability"
 msgstr ""
 
-#: source/php/AcfFields/php/offering-time.php:150
+#: source/php/AcfFields/php/offering-time.php:192
 msgid "Describe when and how the offering is available, e.g. by agreement or several periods."
 msgstr ""
 
-#: source/php/AcfFields/php/offering-time.php:160
+#: source/php/AcfFields/php/offering-time.php:202
 msgid "E.g. By agreement, or February–April"
 msgstr ""
 
-#: source/php/AcfFields/php/offering-time.php:166
+#: source/php/AcfFields/php/offering-time.php:208
 msgid "Runs from"
 msgstr ""
 
-#: source/php/AcfFields/php/offering-time.php:184
+#: source/php/AcfFields/php/offering-time.php:226
 msgid "Runs until"
 msgstr ""
 
-#: source/php/AcfFields/php/offering-time.php:188
+#: source/php/AcfFields/php/offering-time.php:230
 msgid "Set an end date, e.g. the end of the school year, so that the offering does not stay published forever."
 msgstr ""
 
-#: source/php/AcfFields/php/offering-time.php:202
+#: source/php/AcfFields/php/offering-time.php:244
 msgid "Bookable from"
 msgstr ""
 
-#: source/php/AcfFields/php/offering-time.php:206
-#: source/php/AcfFields/php/offering-time.php:224
+#: source/php/AcfFields/php/offering-time.php:248
+#: source/php/AcfFields/php/offering-time.php:266
 msgid "If left empty, the offering is bookable while it runs."
 msgstr ""
 
-#: source/php/AcfFields/php/offering-time.php:220
+#: source/php/AcfFields/php/offering-time.php:262
 msgid "Bookable until"
 msgstr ""
 

@@ -42,36 +42,36 @@ msgstr ""
 msgid "Organizer & audience"
 msgstr "Arrangör och målgrupp"
 
-#: source/php/AcfFields/php/offering-filters.php:10
+#: source/php/AcfFields/php/offering-time.php:10
 #: source/php/Taxonomies/OfferingType.php:31
 msgid "Offering type"
 msgstr "Typ av erbjudande"
 
-#: source/php/AcfFields/php/offering-filters.php:14
+#: source/php/AcfFields/php/offering-time.php:14
 msgid "Upcoming dates: fixed dates with registration. On demand: no fixed dates, booked per school or class."
 msgstr "Kommande datum: fasta tider med anmälan. På beställning: inga fasta datum, bokas per skola eller klass."
 
-#: source/php/AcfFields/php/offering-filters.php:34
+#: source/php/AcfFields/php/offering-filters.php:10
 #: source/php/Taxonomies/Organization.php:36
 msgid "Organizers"
 msgstr "Arrangörer"
 
-#: source/php/AcfFields/php/offering-filters.php:126
+#: source/php/AcfFields/php/offering-filters.php:102
 #: source/php/Taxonomies/Participants.php:31
 #: source/php/Taxonomies/Participants.php:36
 msgid "Participants"
 msgstr "Deltagare"
 
-#: source/php/AcfFields/php/offering-filters.php:130
+#: source/php/AcfFields/php/offering-filters.php:106
 msgid "Does the offering involve students?"
 msgstr "Deltar elever?"
 
-#: source/php/AcfFields/php/offering-filters.php:102
+#: source/php/AcfFields/php/offering-filters.php:78
 #: source/php/Taxonomies/StaffRole.php:36
 msgid "Staff roles"
 msgstr "Personalroller"
 
-#: source/php/AcfFields/php/offering-filters.php:174
+#: source/php/AcfFields/php/offering-filters.php:150
 #: source/php/Taxonomies/Label.php:36
 msgid "Labels"
 msgstr "Märkningar"
@@ -108,22 +108,22 @@ msgstr "På en plats"
 msgid "Location name"
 msgstr "Platsens namn"
 
-#: source/php/AcfFields/php/offering-place.php:87
+#: source/php/AcfFields/php/offering-place.php:92
 msgid "E.g. Pedagogiskt center"
 msgstr "T.ex. Pedagogiskt center"
 
-#: source/php/AcfFields/php/offering-place.php:93
+#: source/php/AcfFields/php/offering-place.php:98
 msgid "Address"
 msgstr "Adress"
 
-#: source/php/AcfFields/php/offering-place.php:125
+#: source/php/AcfFields/php/offering-place.php:130
 msgid "Online link"
 msgstr "Länk till onlinetillfälle"
 
-#: source/php/AcfFields/php/offering-place.php:146
+#: source/php/AcfFields/php/offering-place.php:151
 #: source/php/AcfFields/php/offering-presentation.php:51
 #: source/php/AcfFields/php/offering-presentation.php:68
-#: source/php/AcfFields/php/offering-registration.php:119
+#: source/php/AcfFields/php/offering-registration.php:55
 msgid "https://"
 msgstr "https://"
 
@@ -208,60 +208,43 @@ msgstr "T.ex. \"Personal går gratis\" eller vad som ingår i priset."
 msgid "Registration"
 msgstr "Anmälan"
 
-#: source/php/AcfFields/php/offering-registration.php:10
+#: source/php/AcfFields/php/offering-time.php:152
 msgid "Last day of registration"
 msgstr "Sista anmälningsdag"
 
-#: source/php/AcfFields/php/offering-registration.php:14
-msgid "Add more than one row when there are several booking periods."
-msgstr "Lägg till fler rader om det finns flera bokningsperioder."
-
-#: source/php/AcfFields/php/offering-registration.php:27
-msgid "Add deadline"
-msgstr "Lägg till datum"
-
-#: source/php/AcfFields/php/offering-registration.php:32
-#: source/php/AcfFields/php/offering-time.php:50
+#: source/php/AcfFields/php/offering-time.php:74
 msgid "Date"
 msgstr "Datum"
 
-#: source/php/AcfFields/php/offering-registration.php:51
-msgid "Applies to"
-msgstr "Gäller"
-
-#: source/php/AcfFields/php/offering-registration.php:65
-msgid "E.g. Autumn term 2026"
-msgstr "T.ex. Hösttermin 2026"
-
-#: source/php/AcfFields/php/offering-registration.php:74
+#: source/php/AcfFields/php/offering-registration.php:10
 msgid "Registration method"
 msgstr "Anmälningsförfarande"
 
-#: source/php/AcfFields/php/offering-registration.php:87
+#: source/php/AcfFields/php/offering-registration.php:23
 msgid "Link"
 msgstr "Länk"
 
-#: source/php/AcfFields/php/offering-registration.php:88
+#: source/php/AcfFields/php/offering-registration.php:24
 msgid "Email"
 msgstr "E-post"
 
-#: source/php/AcfFields/php/offering-registration.php:89
+#: source/php/AcfFields/php/offering-registration.php:25
 msgid "No registration"
 msgstr "Ingen anmälan"
 
-#: source/php/AcfFields/php/offering-registration.php:98
+#: source/php/AcfFields/php/offering-registration.php:34
 msgid "Registration link"
 msgstr "Anmälningslänk"
 
-#: source/php/AcfFields/php/offering-registration.php:123
+#: source/php/AcfFields/php/offering-registration.php:59
 msgid "Registration email"
 msgstr "E-post för anmälan"
 
-#: source/php/AcfFields/php/offering-registration.php:150
+#: source/php/AcfFields/php/offering-registration.php:86
 msgid "Registration info"
 msgstr "Information om anmälan"
 
-#: source/php/AcfFields/php/offering-registration.php:154
+#: source/php/AcfFields/php/offering-registration.php:90
 msgid "E.g. \"The principal orders via email\"."
 msgstr "T.ex. \"Rektor beställer via e-post\"."
 
@@ -269,23 +252,23 @@ msgstr "T.ex. \"Rektor beställer via e-post\"."
 msgid "Time"
 msgstr "Tid"
 
-#: source/php/AcfFields/php/offering-time.php:69
+#: source/php/AcfFields/php/offering-time.php:93
 msgid "Start time"
 msgstr "Starttid"
 
-#: source/php/AcfFields/php/offering-time.php:87
+#: source/php/AcfFields/php/offering-time.php:111
 msgid "End time"
 msgstr "Sluttid"
 
-#: source/php/AcfFields/php/offering-time.php:105
+#: source/php/AcfFields/php/offering-time.php:129
 msgid "Note"
 msgstr "Kommentar"
 
-#: source/php/AcfFields/php/offering-time.php:119
+#: source/php/AcfFields/php/offering-time.php:143
 msgid "E.g. Session 1"
 msgstr "T.ex. Pass 1"
 
-#: source/php/AcfFields/php/offering-time.php:146
+#: source/php/AcfFields/php/offering-time.php:188
 msgid "Availability"
 msgstr "Tillgänglighet"
 
@@ -495,28 +478,28 @@ msgstr "Lägg till eller ta bort %s"
 msgid "Choose from most used %s"
 msgstr "Välj bland mest använda %s"
 
-#: source/php/AcfFields/php/offering-filters.php:58
+#: source/php/AcfFields/php/offering-filters.php:34
 #: source/php/Taxonomies/SchoolForm.php:36
 msgid "Target groups"
 msgstr "Målgrupper"
 
-#: source/php/AcfFields/php/offering-filters.php:62
+#: source/php/AcfFields/php/offering-filters.php:38
 msgid "Adapted compulsory school and adapted upper secondary school are included in each stage."
 msgstr "Anpassad grundskola och anpassad gymnasieskola ingår i respektive stadium."
 
-#: source/php/AcfFields/php/offering-filters.php:82
+#: source/php/AcfFields/php/offering-filters.php:58
 msgid "Target group, comment"
 msgstr "Målgrupp, kommentar"
 
-#: source/php/AcfFields/php/offering-filters.php:86
+#: source/php/AcfFields/php/offering-filters.php:62
 msgid "Narrows down within the selected target groups. It does not replace them."
 msgstr "Avgränsar ytterligare inom de valda målgrupperna, ersätter dem inte."
 
-#: source/php/AcfFields/php/offering-filters.php:96
+#: source/php/AcfFields/php/offering-filters.php:72
 msgid "E.g. Only for grade 3"
 msgstr "T.ex. Endast för årskurs 3"
 
-#: source/php/AcfFields/php/offering-filters.php:150
+#: source/php/AcfFields/php/offering-filters.php:126
 #: source/php/Taxonomies/Subject.php:36
 msgid "Subjects and areas"
 msgstr "Ämnen och områden"
@@ -530,7 +513,7 @@ msgid "We come to you"
 msgstr "Vi kommer till er"
 
 #: source/php/AcfFields/php/offering-place.php:69
-#: source/php/AcfFields/php/offering-place.php:97
+#: source/php/AcfFields/php/offering-place.php:102
 msgid "Only filled in if the offering takes place at a venue."
 msgstr "Fylls bara i om erbjudandet genomförs på en plats."
 
@@ -542,52 +525,52 @@ msgstr "Behövs bara om erbjudandet har flera priser."
 msgid "E.g. Accompanying adult"
 msgstr "T.ex. Medföljande vuxen"
 
-#: source/php/AcfFields/php/offering-time.php:22
+#: source/php/AcfFields/php/offering-time.php:46
 msgid "Offerings with fixed dates"
 msgstr "Erbjudanden med fasta datum"
 
-#: source/php/AcfFields/php/offering-time.php:28
+#: source/php/AcfFields/php/offering-time.php:52
 msgid "Dates and times"
 msgstr "Datum och tider"
 
-#: source/php/AcfFields/php/offering-time.php:45
+#: source/php/AcfFields/php/offering-time.php:69
 msgid "Add date"
 msgstr "Lägg till datum"
 
-#: source/php/AcfFields/php/offering-time.php:140
+#: source/php/AcfFields/php/offering-time.php:182
 msgid "Offerings without fixed dates"
 msgstr "Erbjudanden utan fasta datum"
 
-#: source/php/AcfFields/php/offering-time.php:150
+#: source/php/AcfFields/php/offering-time.php:192
 msgid "Describe when and how the offering is available, e.g. by agreement or several periods."
 msgstr "Beskriv när och hur erbjudandet finns, t.ex. enligt överenskommelse eller flera perioder."
 
-#: source/php/AcfFields/php/offering-time.php:160
+#: source/php/AcfFields/php/offering-time.php:202
 msgid "E.g. By agreement, or February–April"
 msgstr "T.ex. Enligt överenskommelse, eller Februari–april"
 
-#: source/php/AcfFields/php/offering-time.php:166
+#: source/php/AcfFields/php/offering-time.php:208
 msgid "Runs from"
 msgstr "Genomförs från"
 
-#: source/php/AcfFields/php/offering-time.php:184
+#: source/php/AcfFields/php/offering-time.php:226
 msgid "Runs until"
 msgstr "Genomförs till"
 
-#: source/php/AcfFields/php/offering-time.php:188
+#: source/php/AcfFields/php/offering-time.php:230
 msgid "Set an end date, e.g. the end of the school year, so that the offering does not stay published forever."
 msgstr "Ange ett slutdatum, t.ex. läsårets slut, så att erbjudandet inte ligger kvar för evigt."
 
-#: source/php/AcfFields/php/offering-time.php:202
+#: source/php/AcfFields/php/offering-time.php:244
 msgid "Bookable from"
 msgstr "Bokningsbar från"
 
-#: source/php/AcfFields/php/offering-time.php:206
-#: source/php/AcfFields/php/offering-time.php:224
+#: source/php/AcfFields/php/offering-time.php:248
+#: source/php/AcfFields/php/offering-time.php:266
 msgid "If left empty, the offering is bookable while it runs."
 msgstr "Lämnas fältet tomt gäller genomförandeperioden."
 
-#: source/php/AcfFields/php/offering-time.php:220
+#: source/php/AcfFields/php/offering-time.php:262
 msgid "Bookable until"
 msgstr "Bokningsbar till"
 

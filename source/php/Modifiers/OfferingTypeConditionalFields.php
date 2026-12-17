@@ -23,7 +23,7 @@ class OfferingTypeConditionalFields implements Hookable
         'on-demand' => [
             'field_iem_fixedDatesHeading',
             'field_iem_occasions',
-            'field_iem_registrationDeadlines',
+            'field_iem_registrationDeadline',
         ],
         'scheduled' => [
             'field_iem_noFixedDatesHeading',

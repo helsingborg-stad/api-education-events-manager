@@ -38,6 +38,12 @@ class App
         $this->hooksRegistrar->register($offeringTypeConditionalFields);
     }
 
+    public function setupLegacyRegistrationDeadline(): void
+    {
+        $legacyRegistrationDeadline = new \InternalEventsManager\Modifiers\LegacyRegistrationDeadline($this->wpService);
+        $this->hooksRegistrar->register($legacyRegistrationDeadline);
+    }
+
     public function hideConditionalFieldsInRest(): void
     {
         $hideConditionalFieldsInRest = new \InternalEventsManager\Modifiers\HideConditionalFieldsInRest($this->wpService, $this->appConfig->getOfferingPostType());

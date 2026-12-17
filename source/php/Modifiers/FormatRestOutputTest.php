@@ -28,11 +28,7 @@ class FormatRestOutputTest extends TestCase
                 ['name' => 'priceLabel', 'type' => 'text'],
             ],
         ],
-        'registrationDeadlines'         => [
-            'key'        => 'field_iem_registrationDeadlines',
-            'type'       => 'repeater',
-            'sub_fields' => [['name' => 'date', 'type' => 'date_picker'], ['name' => 'deadlineLabel', 'type' => 'text']],
-        ],
+        'registrationDeadline'          => ['key' => 'field_iem_registrationDeadline', 'type' => 'date_picker'],
     ];
 
     /**
@@ -73,12 +69,12 @@ class FormatRestOutputTest extends TestCase
     public function testFormatsRows(): void
     {
         $acf = static::format([
-            'pricesList'            => [['price' => 120, 'unit' => 'per_occasion', 'priceLabel' => '']],
-            'registrationDeadlines' => [['date' => '20261231', 'deadlineLabel' => 'Inför vårterminen']],
+            'pricesList'           => [['price' => 120, 'unit' => 'per_occasion', 'priceLabel' => '']],
+            'registrationDeadline' => '20261231',
         ]);
 
         static::assertSame([['price' => 120, 'unit' => 'per_occasion', 'unitLabel' => 'per tillfälle', 'priceLabel' => null]], $acf['prices']);
-        static::assertSame([['date' => '20261231', 'appliesTo' => 'Inför vårterminen']], $acf['registrationDeadlines']);
+        static::assertSame('20261231', $acf['registrationDeadline']);
     }
 
     /**

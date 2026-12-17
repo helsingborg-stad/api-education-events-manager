@@ -39,7 +39,7 @@ The response is shaped to be read without the form at hand:
 | Organizer & audience | `organizers`, `targetGroups`, `targetGroupComment`, `staffRoles`, `participants`, `subjects`, `labels` |
 | Presentation | `images`, `video`, `externalUrl` |
 | Place | `attendanceMode` (`offline`, `online`, `mixed`), `locationType` (`venue`, `school`), `locationName`, `locationAddress` (`address`, `lat`, `lng`), `onlineUrl` |
-| Time | `offeringType`. Upcoming dates: `occasions` (`date`, `startTime`, `endTime`, `description`), `registrationDeadlines` (`date`, `appliesTo`). On demand: `availabilityText`, `runsFrom`, `runsUntil`, `bookableFrom`, `bookableUntil` (bookable until takes the place of a registration deadline) |
+| Time | `offeringType`. Upcoming dates: `occasions` (`date`, `startTime`, `endTime`, `description`), `registrationDeadline` (one date). On demand: `availabilityText`, `runsFrom`, `runsUntil`, `bookableFrom`, `bookableUntil` (bookable until takes the place of a registration deadline) |
 | Registration | `registrationMethod` (`link`, `email`), `registrationUrl`, `registrationEmail`, `registrationInfo` |
 | Price | `isFree`, `prices` (`price`, `unit`, `unitLabel`, `priceLabel`), `priceInfo` |
 

@@ -36,7 +36,6 @@ class FormatRestOutput implements Hookable
         'pricesList'          => 'prices',
         'availableFrom'       => 'runsFrom',
         'availableUntil'      => 'runsUntil',
-        'deadlineLabel'       => 'appliesTo',
     );
 
     private Closure $getField;
