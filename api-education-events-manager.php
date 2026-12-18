@@ -4,7 +4,7 @@
  * Plugin Name:       Education Events Manager
  * Plugin URI:        https://github.com/helsingborg-stad/api-education-events-manager
  * Description:       Creates an api for education offerings such as courses, workshops and bookable activities for schools
- * Version:           4.0.0
+ * Version:           4.0.2
  * Requires PHP:      8.2
  * Author:            Helsingborg Stad
  * Author URI:        https://github.com/helsingborg-stad
