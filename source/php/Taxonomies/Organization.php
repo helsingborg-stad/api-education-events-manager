@@ -1,6 +1,6 @@
 <?php
 
-namespace InternalEventsManager\Taxonomies;
+namespace EducationEventsManager\Taxonomies;
 
 class Organization extends Taxonomy
 {
@@ -28,11 +28,11 @@ class Organization extends Taxonomy
 
     public function getLabelSingular(): string
     {
-        return $this->wpService->__('Organizer', 'api-internal-events-manager');
+        return $this->wpService->__('Organizer', 'api-education-events-manager');
     }
 
     public function getLabelPlural(): string
     {
-        return $this->wpService->__('Organizers', 'api-internal-events-manager');
+        return $this->wpService->__('Organizers', 'api-education-events-manager');
     }
 }

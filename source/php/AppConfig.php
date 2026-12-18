@@ -1,12 +1,12 @@
 <?php
 
-namespace InternalEventsManager;
+namespace EducationEventsManager;
 
 class AppConfig implements AppConfigInterface
 {
     public function getTextDomain(): string
     {
-        return 'api-internal-events-manager';
+        return 'api-education-events-manager';
     }
 
     public function getOfferingPostType(): string

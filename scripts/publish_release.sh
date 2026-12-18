@@ -5,7 +5,7 @@ version=$1
 source_sha=$2
 archive=$3
 repository=$4
-asset="api-internal-events-manager-$version.zip"
+asset="api-education-events-manager-$version.zip"
 tag_ref="refs/tags/$version"
 
 [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "Invalid version" >&2; exit 1; }

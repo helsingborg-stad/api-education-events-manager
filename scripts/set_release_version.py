@@ -9,7 +9,7 @@ HEADER = re.compile(r"(?m)^(\s*\* Version:\s+)(\d+\.\d+\.\d+)(\s*)$")
 
 
 def current(root):
-    match = HEADER.search((root / "api-internal-events-manager.php").read_text())
+    match = HEADER.search((root / "api-education-events-manager.php").read_text())
     if not match:
         raise ValueError("Plugin header has no version")
     return match.group(2)
@@ -18,7 +18,7 @@ def current(root):
 def update(root, version):
     if not re.fullmatch(r"\d+\.\d+\.\d+", version):
         raise ValueError(f"Invalid release version: {version}")
-    plugin = root / "api-internal-events-manager.php"
+    plugin = root / "api-education-events-manager.php"
     text = plugin.read_text()
     if len(HEADER.findall(text)) != 1:
         raise ValueError("Expected exactly one Version header")

@@ -1,6 +1,6 @@
 <?php
 
-namespace InternalEventsManager\Taxonomies;
+namespace EducationEventsManager\Taxonomies;
 
 class Participants extends Taxonomy
 {
@@ -28,19 +28,19 @@ class Participants extends Taxonomy
 
     public function getLabelSingular(): string
     {
-        return $this->wpService->__('Participants', 'api-internal-events-manager');
+        return $this->wpService->__('Participants', 'api-education-events-manager');
     }
 
     public function getLabelPlural(): string
     {
-        return $this->wpService->__('Participants', 'api-internal-events-manager');
+        return $this->wpService->__('Participants', 'api-education-events-manager');
     }
 
     public function getSeed(): array
     {
         return [
-            'with-students'    => $this->wpService->__('With students', 'api-internal-events-manager'),
-            'without-students' => $this->wpService->__('Without students', 'api-internal-events-manager'),
+            'with-students'    => $this->wpService->__('With students', 'api-education-events-manager'),
+            'without-students' => $this->wpService->__('Without students', 'api-education-events-manager'),
         ];
     }
 }

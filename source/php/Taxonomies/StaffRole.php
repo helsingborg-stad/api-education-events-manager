@@ -1,6 +1,6 @@
 <?php
 
-namespace InternalEventsManager\Taxonomies;
+namespace EducationEventsManager\Taxonomies;
 
 class StaffRole extends Taxonomy
 {
@@ -28,23 +28,23 @@ class StaffRole extends Taxonomy
 
     public function getLabelSingular(): string
     {
-        return $this->wpService->__('Staff role', 'api-internal-events-manager');
+        return $this->wpService->__('Staff role', 'api-education-events-manager');
     }
 
     public function getLabelPlural(): string
     {
-        return $this->wpService->__('Staff roles', 'api-internal-events-manager');
+        return $this->wpService->__('Staff roles', 'api-education-events-manager');
     }
 
     public function getSeed(): array
     {
         return [
-            'teachers'        => $this->wpService->__('Teachers', 'api-internal-events-manager'),
-            'preschool-staff' => $this->wpService->__('Preschool staff', 'api-internal-events-manager'),
-            'school-leaders'  => $this->wpService->__('School leaders', 'api-internal-events-manager'),
-            'student-health'  => $this->wpService->__('Student health', 'api-internal-events-manager'),
-            'administration'  => $this->wpService->__('Administration', 'api-internal-events-manager'),
-            'all-staff'       => $this->wpService->__('All staff', 'api-internal-events-manager'),
+            'teachers'        => $this->wpService->__('Teachers', 'api-education-events-manager'),
+            'preschool-staff' => $this->wpService->__('Preschool staff', 'api-education-events-manager'),
+            'school-leaders'  => $this->wpService->__('School leaders', 'api-education-events-manager'),
+            'student-health'  => $this->wpService->__('Student health', 'api-education-events-manager'),
+            'administration'  => $this->wpService->__('Administration', 'api-education-events-manager'),
+            'all-staff'       => $this->wpService->__('All staff', 'api-education-events-manager'),
         ];
     }
 }

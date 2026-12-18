@@ -1,8 +1,8 @@
 <?php
 
-namespace InternalEventsManager\PostTypes;
+namespace EducationEventsManager\PostTypes;
 
-use InternalEventsManager\HooksRegistrar\Hookable;
+use EducationEventsManager\HooksRegistrar\Hookable;
 use PHPUnit\Framework\TestCase;
 use WP_Post_Type;
 use WP_Error;

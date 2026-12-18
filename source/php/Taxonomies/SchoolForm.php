@@ -1,6 +1,6 @@
 <?php
 
-namespace InternalEventsManager\Taxonomies;
+namespace EducationEventsManager\Taxonomies;
 
 class SchoolForm extends Taxonomy
 {
@@ -28,12 +28,12 @@ class SchoolForm extends Taxonomy
 
     public function getLabelSingular(): string
     {
-        return $this->wpService->__('Target group', 'api-internal-events-manager');
+        return $this->wpService->__('Target group', 'api-education-events-manager');
     }
 
     public function getLabelPlural(): string
     {
-        return $this->wpService->__('Target groups', 'api-internal-events-manager');
+        return $this->wpService->__('Target groups', 'api-education-events-manager');
     }
 
     /**
@@ -44,12 +44,12 @@ class SchoolForm extends Taxonomy
     public function getSeed(): array
     {
         return [
-            'preschool'           => $this->wpService->__('Preschool', 'api-internal-events-manager'),
-            'after-school-centre' => $this->wpService->__('After-school centre', 'api-internal-events-manager'),
-            'f-3'                 => $this->wpService->__('Lower stage (F–3)', 'api-internal-events-manager'),
-            '4-6'                 => $this->wpService->__('Middle stage (4–6)', 'api-internal-events-manager'),
-            '7-9'                 => $this->wpService->__('Upper stage (7–9)', 'api-internal-events-manager'),
-            'upper-secondary'     => $this->wpService->__('Upper secondary school', 'api-internal-events-manager'),
+            'preschool'           => $this->wpService->__('Preschool', 'api-education-events-manager'),
+            'after-school-centre' => $this->wpService->__('After-school centre', 'api-education-events-manager'),
+            'f-3'                 => $this->wpService->__('Lower stage (F–3)', 'api-education-events-manager'),
+            '4-6'                 => $this->wpService->__('Middle stage (4–6)', 'api-education-events-manager'),
+            '7-9'                 => $this->wpService->__('Upper stage (7–9)', 'api-education-events-manager'),
+            'upper-secondary'     => $this->wpService->__('Upper secondary school', 'api-education-events-manager'),
         ];
     }
 

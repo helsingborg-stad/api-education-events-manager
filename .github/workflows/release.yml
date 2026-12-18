@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: api-internal-events-manager-release-main
+  group: api-education-events-manager-release-main
   cancel-in-progress: false
 
 jobs:
@@ -45,7 +45,7 @@ jobs:
           python3 scripts/set_release_version.py "$VERSION"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add api-internal-events-manager.php
+          git add api-education-events-manager.php
           if ! git diff --cached --quiet; then
             git commit -m "build: update plugin version to $VERSION"
             git push origin HEAD:main
@@ -87,7 +87,7 @@ jobs:
         env:
           VERSION: ${{ needs.prepare.outputs.version }}
         run: |
-          archive="$RUNNER_TEMP/api-internal-events-manager-$VERSION.zip"
+          archive="$RUNNER_TEMP/api-education-events-manager-$VERSION.zip"
           python3 scripts/release_package.py create "$archive"
           python3 scripts/release_package.py check "$archive"
           bash scripts/test_composer_dist.sh "$archive" "$VERSION"
@@ -97,4 +97,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           VERSION: ${{ needs.prepare.outputs.version }}
           SOURCE_SHA: ${{ needs.prepare.outputs.sha }}
-        run: bash scripts/publish_release.sh "$VERSION" "$SOURCE_SHA" "$RUNNER_TEMP/api-internal-events-manager-$VERSION.zip" "$GITHUB_REPOSITORY"
+        run: bash scripts/publish_release.sh "$VERSION" "$SOURCE_SHA" "$RUNNER_TEMP/api-education-events-manager-$VERSION.zip" "$GITHUB_REPOSITORY"

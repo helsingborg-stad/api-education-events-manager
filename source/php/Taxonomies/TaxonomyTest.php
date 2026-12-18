@@ -1,6 +1,6 @@
 <?php
 
-namespace InternalEventsManager\Taxonomies;
+namespace EducationEventsManager\Taxonomies;
 
 use PHPUnit\Framework\TestCase;
 use WP_Error;
@@ -73,7 +73,7 @@ class TaxonomyTest extends TestCase
 
         static::assertSame([['On demand', 'offering-type', ['slug' => 'on-demand']]], $wpService->insertedTerms);
         static::assertSame([[1, 'offering-type', ['name' => 'Upcoming dates']]], $wpService->updatedTerms);
-        static::assertArrayHasKey('internal_events_manager_seeded_offering-type', $wpService->options);
+        static::assertArrayHasKey('education_events_manager_seeded_offering-type', $wpService->options);
     }
 
     /**
@@ -98,7 +98,7 @@ class TaxonomyTest extends TestCase
     public function testSeedRunsAgainWhenSeedChanges(): void
     {
         $wpService                                                          = static::createWpService();
-        $wpService->options['internal_events_manager_seeded_offering-type'] = md5((string) json_encode(['scheduled' => 'Upcoming dates']));
+        $wpService->options['education_events_manager_seeded_offering-type'] = md5((string) json_encode(['scheduled' => 'Upcoming dates']));
 
         (new OfferingType($wpService))->seed();
 
@@ -115,7 +115,7 @@ class TaxonomyTest extends TestCase
 
         (new OfferingType($wpService))->seed();
 
-        static::assertArrayNotHasKey('internal_events_manager_seeded_offering-type', $wpService->options);
+        static::assertArrayNotHasKey('education_events_manager_seeded_offering-type', $wpService->options);
     }
 
     /**
@@ -125,7 +125,7 @@ class TaxonomyTest extends TestCase
     {
         $wpService                                                          = static::createWpService();
         $wpService->existingTerms                                           = ['scheduled', 'on-demand'];
-        $wpService->options['internal_events_manager_seeded_offering-type'] = md5((string) json_encode(['scheduled' => 'Old name', 'on-demand' => 'On demand']));
+        $wpService->options['education_events_manager_seeded_offering-type'] = md5((string) json_encode(['scheduled' => 'Old name', 'on-demand' => 'On demand']));
 
         (new OfferingType($wpService))->seed();
 

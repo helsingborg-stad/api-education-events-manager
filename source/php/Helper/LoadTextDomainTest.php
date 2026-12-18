@@ -1,6 +1,6 @@
 <?php
 
-namespace InternalEventsManager\Helper;
+namespace EducationEventsManager\Helper;
 
 use PHPUnit\Framework\TestCase;
 use WpService\Contracts\AddAction;
@@ -14,14 +14,14 @@ class LoadTextDomainTest extends TestCase
     public function testLoadsTextDomainWithPathRelativeToPluginsDirectory(): void
     {
         if (!defined('INTERNAL_EVENTS_MANAGER_PATH')) {
-            define('INTERNAL_EVENTS_MANAGER_PATH', '/var/www/html/wp-content/plugins/api-internal-events-manager/');
+            define('INTERNAL_EVENTS_MANAGER_PATH', '/var/www/html/wp-content/plugins/api-education-events-manager/');
         }
 
         $wpService = static::createWpService();
-        (new LoadTextDomain('api-internal-events-manager', $wpService))->loadTextDomain();
+        (new LoadTextDomain('api-education-events-manager', $wpService))->loadTextDomain();
 
         static::assertSame(
-            ['api-internal-events-manager', false, 'api-internal-events-manager/languages'],
+            ['api-education-events-manager', false, 'api-education-events-manager/languages'],
             $wpService->loaded
         );
     }

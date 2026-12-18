@@ -3,11 +3,11 @@
 if (function_exists('acf_add_local_field_group')) {
     acf_add_local_field_group(array(
         'key' => 'group_iem_place',
-        'title' => __('Place', 'api-internal-events-manager'),
+        'title' => __('Place', 'api-education-events-manager'),
         'fields' => array(
             0 => array(
                 'key' => 'field_iem_attendancemode',
-                'label' => __('Attendance mode', 'api-internal-events-manager'),
+                'label' => __('Attendance mode', 'api-education-events-manager'),
                 'name' => 'attendancemode',
                 'aria-label' => '',
                 'type' => 'button_group',
@@ -20,9 +20,9 @@ if (function_exists('acf_add_local_field_group')) {
                     'id' => '',
                 ),
                 'choices' => array(
-                    'offline' => __('On site', 'api-internal-events-manager'),
-                    'online' => __('Online', 'api-internal-events-manager'),
-                    'mixed' => __('On site and online', 'api-internal-events-manager'),
+                    'offline' => __('On site', 'api-education-events-manager'),
+                    'online' => __('Online', 'api-education-events-manager'),
+                    'mixed' => __('On site and online', 'api-education-events-manager'),
                 ),
                 'default_value' => 'offline',
                 'return_format' => 'value',
@@ -31,11 +31,11 @@ if (function_exists('acf_add_local_field_group')) {
             ),
             1 => array(
                 'key' => 'field_iem_locationType',
-                'label' => __('Where', 'api-internal-events-manager'),
+                'label' => __('Where', 'api-education-events-manager'),
                 'name' => 'locationType',
                 'aria-label' => '',
                 'type' => 'button_group',
-                'instructions' => __('"We come to you" means the organizer comes to (or delivers to) the booking school.', 'api-internal-events-manager'),
+                'instructions' => __('"We come to you" means the organizer comes to (or delivers to) the booking school.', 'api-education-events-manager'),
                 'required' => 0,
                 'conditional_logic' => array(
                     0 => array(
@@ -52,8 +52,8 @@ if (function_exists('acf_add_local_field_group')) {
                     'id' => '',
                 ),
                 'choices' => array(
-                    'venue' => __('At a venue', 'api-internal-events-manager'),
-                    'school' => __('We come to you', 'api-internal-events-manager'),
+                    'venue' => __('At a venue', 'api-education-events-manager'),
+                    'school' => __('We come to you', 'api-education-events-manager'),
                 ),
                 'default_value' => 'venue',
                 'return_format' => 'value',
@@ -62,11 +62,11 @@ if (function_exists('acf_add_local_field_group')) {
             ),
             2 => array(
                 'key' => 'field_iem_locationName',
-                'label' => __('Location name', 'api-internal-events-manager'),
+                'label' => __('Location name', 'api-education-events-manager'),
                 'name' => 'locationName',
                 'aria-label' => '',
                 'type' => 'text',
-                'instructions' => __('Only filled in if the offering takes place at a venue.', 'api-internal-events-manager'),
+                'instructions' => __('Only filled in if the offering takes place at a venue.', 'api-education-events-manager'),
                 'required' => 0,
                 'conditional_logic' => array(
                     0 => array(
@@ -89,17 +89,17 @@ if (function_exists('acf_add_local_field_group')) {
                 ),
                 'default_value' => '',
                 'maxlength' => '',
-                'placeholder' => __('E.g. Pedagogiskt center', 'api-internal-events-manager'),
+                'placeholder' => __('E.g. Pedagogiskt center', 'api-education-events-manager'),
                 'prepend' => '',
                 'append' => '',
             ),
             3 => array(
                 'key' => 'field_iem_locationAddress',
-                'label' => __('Address', 'api-internal-events-manager'),
+                'label' => __('Address', 'api-education-events-manager'),
                 'name' => 'locationAddress',
                 'aria-label' => '',
                 'type' => 'google_map',
-                'instructions' => __('Only filled in if the offering takes place at a venue.', 'api-internal-events-manager'),
+                'instructions' => __('Only filled in if the offering takes place at a venue.', 'api-education-events-manager'),
                 'required' => 0,
                 'conditional_logic' => array(
                     0 => array(
@@ -127,7 +127,7 @@ if (function_exists('acf_add_local_field_group')) {
             ),
             4 => array(
                 'key' => 'field_iem_onlineAttendenceUrl',
-                'label' => __('Online link', 'api-internal-events-manager'),
+                'label' => __('Online link', 'api-education-events-manager'),
                 'name' => 'onlineAttendenceUrl',
                 'aria-label' => '',
                 'type' => 'url',
@@ -148,7 +148,7 @@ if (function_exists('acf_add_local_field_group')) {
                     'id' => '',
                 ),
                 'default_value' => '',
-                'placeholder' => __('https://', 'api-internal-events-manager'),
+                'placeholder' => __('https://', 'api-education-events-manager'),
             ),
         ),
         'location' => array(

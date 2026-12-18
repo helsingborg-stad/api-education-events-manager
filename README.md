@@ -1,8 +1,8 @@
-# API Internal Events Manager
+# API Education Events Manager
 
 > Working name. The final name is decided before production.
 
-WordPress plugin that creates an API for internal offerings such as courses,
+WordPress plugin that creates an API for education offerings such as courses,
 workshops and bookable activities for schools. It is built like
 [api-event-manager](https://github.com/helsingborg-stad/api-event-manager) and
 runs on a Municipio site.
@@ -70,7 +70,7 @@ composer make-pot && composer update-po && composer make-mo
 Seeds the pilot examples on a local site (replaces earlier seeded posts):
 
 ```sh
-wp eval-file wp-content/plugins/api-internal-events-manager/scripts/seed-test-data.php --url=localhost:8080/pc/
+wp eval-file wp-content/plugins/api-education-events-manager/scripts/seed-test-data.php --url=localhost:8080/pc/
 ```
 
 ## Deploy
@@ -80,7 +80,7 @@ Releases follow the same flow as
 Pushes to `main` and manual runs of **Publish Composer release** create
 semantic-versioned releases from Git history (GitVersion). The workflow updates
 the version in the plugin header, runs the tests and publishes
-`api-internal-events-manager-<version>.zip`. Version commits do not trigger
+`api-education-events-manager-<version>.zip`. Version commits do not trigger
 another release.
 
 The ZIP is for Composer, not direct WordPress installation. It contains the

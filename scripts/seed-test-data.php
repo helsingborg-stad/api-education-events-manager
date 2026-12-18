@@ -4,7 +4,7 @@
  * Seeds the pilot test examples from Pedagogiskt center (PC).
  * Local development only. Re-running replaces earlier seeded posts.
  *
- * wp eval-file wp-content/plugins/api-internal-events-manager/scripts/seed-test-data.php --url=localhost:8080/pc/
+ * wp eval-file wp-content/plugins/api-education-events-manager/scripts/seed-test-data.php --url=localhost:8080/pc/
  */
 
 if (!defined('WP_CLI')) {

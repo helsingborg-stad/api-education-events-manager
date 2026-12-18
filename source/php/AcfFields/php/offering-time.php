@@ -3,15 +3,15 @@
 if (function_exists('acf_add_local_field_group')) {
     acf_add_local_field_group(array(
         'key' => 'group_iem_time',
-        'title' => __('Time', 'api-internal-events-manager'),
+        'title' => __('Time', 'api-education-events-manager'),
         'fields' => array(
             0 => array(
                 'key' => 'field_iem_offeringType',
-                'label' => __('Offering type', 'api-internal-events-manager'),
+                'label' => __('Offering type', 'api-education-events-manager'),
                 'name' => 'offeringType',
                 'aria-label' => '',
                 'type' => 'taxonomy',
-                'instructions' => __('Upcoming dates: fixed dates with registration. On demand: no fixed dates, booked per school or class.', 'api-internal-events-manager'),
+                'instructions' => __('Upcoming dates: fixed dates with registration. On demand: no fixed dates, booked per school or class.', 'api-education-events-manager'),
                 'required' => 1,
                 'conditional_logic' => 0,
                 'wrapper' => array(
@@ -43,13 +43,13 @@ if (function_exists('acf_add_local_field_group')) {
                     'class' => '',
                     'id' => '',
                 ),
-                'message' => __('Offerings with fixed dates', 'api-internal-events-manager'),
+                'message' => __('Offerings with fixed dates', 'api-education-events-manager'),
                 'new_lines' => '',
                 'esc_html' => 0,
             ),
             2 => array(
                 'key' => 'field_iem_occasions',
-                'label' => __('Dates and times', 'api-internal-events-manager'),
+                'label' => __('Dates and times', 'api-education-events-manager'),
                 'name' => 'occasions',
                 'aria-label' => '',
                 'type' => 'repeater',
@@ -66,12 +66,12 @@ if (function_exists('acf_add_local_field_group')) {
                 'min' => 0,
                 'max' => 0,
                 'collapsed' => '',
-                'button_label' => __('Add date', 'api-internal-events-manager'),
+                'button_label' => __('Add date', 'api-education-events-manager'),
                 'rows_per_page' => 20,
                 'sub_fields' => array(
                     0 => array(
                         'key' => 'field_iem_occasionDate',
-                        'label' => __('Date', 'api-internal-events-manager'),
+                        'label' => __('Date', 'api-education-events-manager'),
                         'name' => 'date',
                         'aria-label' => '',
                         'type' => 'date_picker',
@@ -90,7 +90,7 @@ if (function_exists('acf_add_local_field_group')) {
                     ),
                     1 => array(
                         'key' => 'field_iem_startTime',
-                        'label' => __('Start time', 'api-internal-events-manager'),
+                        'label' => __('Start time', 'api-education-events-manager'),
                         'name' => 'startTime',
                         'aria-label' => '',
                         'type' => 'time_picker',
@@ -108,7 +108,7 @@ if (function_exists('acf_add_local_field_group')) {
                     ),
                     2 => array(
                         'key' => 'field_iem_endTime',
-                        'label' => __('End time', 'api-internal-events-manager'),
+                        'label' => __('End time', 'api-education-events-manager'),
                         'name' => 'endTime',
                         'aria-label' => '',
                         'type' => 'time_picker',
@@ -126,7 +126,7 @@ if (function_exists('acf_add_local_field_group')) {
                     ),
                     3 => array(
                         'key' => 'field_iem_occasionDescription',
-                        'label' => __('Note', 'api-internal-events-manager'),
+                        'label' => __('Note', 'api-education-events-manager'),
                         'name' => 'description',
                         'aria-label' => '',
                         'type' => 'text',
@@ -140,7 +140,7 @@ if (function_exists('acf_add_local_field_group')) {
                         ),
                         'default_value' => '',
                         'maxlength' => '',
-                        'placeholder' => __('E.g. Session 1', 'api-internal-events-manager'),
+                        'placeholder' => __('E.g. Session 1', 'api-education-events-manager'),
                         'prepend' => '',
                         'append' => '',
                         'parent_repeater' => 'field_iem_occasions',
@@ -149,7 +149,7 @@ if (function_exists('acf_add_local_field_group')) {
             ),
             3 => array(
                 'key' => 'field_iem_registrationDeadline',
-                'label' => __('Last day of registration', 'api-internal-events-manager'),
+                'label' => __('Last day of registration', 'api-education-events-manager'),
                 'name' => 'registrationDeadline',
                 'aria-label' => '',
                 'type' => 'date_picker',
@@ -179,17 +179,17 @@ if (function_exists('acf_add_local_field_group')) {
                     'class' => '',
                     'id' => '',
                 ),
-                'message' => __('Offerings without fixed dates', 'api-internal-events-manager'),
+                'message' => __('Offerings without fixed dates', 'api-education-events-manager'),
                 'new_lines' => '',
                 'esc_html' => 0,
             ),
             5 => array(
                 'key' => 'field_iem_availabilityText',
-                'label' => __('Availability', 'api-internal-events-manager'),
+                'label' => __('Availability', 'api-education-events-manager'),
                 'name' => 'availabilityText',
                 'aria-label' => '',
                 'type' => 'text',
-                'instructions' => __('Describe when and how the offering is available, e.g. by agreement or several periods.', 'api-internal-events-manager'),
+                'instructions' => __('Describe when and how the offering is available, e.g. by agreement or several periods.', 'api-education-events-manager'),
                 'required' => 0,
                 'conditional_logic' => 0,
                 'wrapper' => array(
@@ -199,13 +199,13 @@ if (function_exists('acf_add_local_field_group')) {
                 ),
                 'default_value' => '',
                 'maxlength' => '',
-                'placeholder' => __('E.g. By agreement, or February–April', 'api-internal-events-manager'),
+                'placeholder' => __('E.g. By agreement, or February–April', 'api-education-events-manager'),
                 'prepend' => '',
                 'append' => '',
             ),
             6 => array(
                 'key' => 'field_iem_availableFrom',
-                'label' => __('Runs from', 'api-internal-events-manager'),
+                'label' => __('Runs from', 'api-education-events-manager'),
                 'name' => 'availableFrom',
                 'aria-label' => '',
                 'type' => 'date_picker',
@@ -223,11 +223,11 @@ if (function_exists('acf_add_local_field_group')) {
             ),
             7 => array(
                 'key' => 'field_iem_availableUntil',
-                'label' => __('Runs until', 'api-internal-events-manager'),
+                'label' => __('Runs until', 'api-education-events-manager'),
                 'name' => 'availableUntil',
                 'aria-label' => '',
                 'type' => 'date_picker',
-                'instructions' => __('Set an end date, e.g. the end of the school year, so that the offering does not stay published forever.', 'api-internal-events-manager'),
+                'instructions' => __('Set an end date, e.g. the end of the school year, so that the offering does not stay published forever.', 'api-education-events-manager'),
                 'required' => 0,
                 'conditional_logic' => 0,
                 'wrapper' => array(
@@ -241,11 +241,11 @@ if (function_exists('acf_add_local_field_group')) {
             ),
             8 => array(
                 'key' => 'field_iem_bookableFrom',
-                'label' => __('Bookable from', 'api-internal-events-manager'),
+                'label' => __('Bookable from', 'api-education-events-manager'),
                 'name' => 'bookableFrom',
                 'aria-label' => '',
                 'type' => 'date_picker',
-                'instructions' => __('If left empty, the offering is bookable while it runs.', 'api-internal-events-manager'),
+                'instructions' => __('If left empty, the offering is bookable while it runs.', 'api-education-events-manager'),
                 'required' => 0,
                 'conditional_logic' => 0,
                 'wrapper' => array(
@@ -259,11 +259,11 @@ if (function_exists('acf_add_local_field_group')) {
             ),
             9 => array(
                 'key' => 'field_iem_bookableUntil',
-                'label' => __('Bookable until', 'api-internal-events-manager'),
+                'label' => __('Bookable until', 'api-education-events-manager'),
                 'name' => 'bookableUntil',
                 'aria-label' => '',
                 'type' => 'date_picker',
-                'instructions' => __('If left empty, the offering is bookable while it runs.', 'api-internal-events-manager'),
+                'instructions' => __('If left empty, the offering is bookable while it runs.', 'api-education-events-manager'),
                 'required' => 0,
                 'conditional_logic' => 0,
                 'wrapper' => array(

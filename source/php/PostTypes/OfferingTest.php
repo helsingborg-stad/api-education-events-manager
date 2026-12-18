@@ -1,6 +1,6 @@
 <?php
 
-namespace InternalEventsManager\PostTypes;
+namespace EducationEventsManager\PostTypes;
 
 use PHPUnit\Framework\TestCase;
 use WP_Post_Type;

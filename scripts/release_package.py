@@ -12,12 +12,12 @@ import subprocess
 import zipfile
 from pathlib import Path, PurePosixPath
 
-ROOT_FILES = {"api-internal-events-manager.php", "composer.json", "LICENSE", "README.md"}
+ROOT_FILES = {"api-education-events-manager.php", "composer.json", "LICENSE", "README.md"}
 REQUIRED = ROOT_FILES | {
     "source/php/App.php",
     "source/php/AcfFields/json/offering-filters.json",
     "source/php/AcfFields/php/offering-filters.php",
-    "languages/api-internal-events-manager-sv_SE.mo",
+    "languages/api-education-events-manager-sv_SE.mo",
 }
 FORBIDDEN = re.compile(
     r"(^|/)(vendor|node_modules|\.git|\.github|\.env(?:\..*)?|\.npmrc|.*\.(?:pem|key|crt)|.*(?:Test|\.test)\.php)(/|$)",
