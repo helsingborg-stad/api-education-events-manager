@@ -4,7 +4,7 @@
  * Plugin Name:       Internal Events Manager
  * Plugin URI:        https://github.com/helsingborg-stad/api-internal-events-manager
  * Description:       Creates an api for internal offerings such as courses, workshops and bookable activities for schools
- * Version:           3.0.0
+ * Version:           3.1.0
  * Requires PHP:      8.2
  * Author:            Helsingborg Stad
  * Author URI:        https://github.com/helsingborg-stad
