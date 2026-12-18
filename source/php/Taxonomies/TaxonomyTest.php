@@ -97,7 +97,7 @@ class TaxonomyTest extends TestCase
      */
     public function testSeedRunsAgainWhenSeedChanges(): void
     {
-        $wpService                                                          = static::createWpService();
+        $wpService                                                           = static::createWpService();
         $wpService->options['education_events_manager_seeded_offering-type'] = md5((string) json_encode(['scheduled' => 'Upcoming dates']));
 
         (new OfferingType($wpService))->seed();
@@ -123,8 +123,8 @@ class TaxonomyTest extends TestCase
      */
     public function testSeedRenamesExistingTermsWhenNameChanges(): void
     {
-        $wpService                                                          = static::createWpService();
-        $wpService->existingTerms                                           = ['scheduled', 'on-demand'];
+        $wpService                                                           = static::createWpService();
+        $wpService->existingTerms                                            = ['scheduled', 'on-demand'];
         $wpService->options['education_events_manager_seeded_offering-type'] = md5((string) json_encode(['scheduled' => 'Old name', 'on-demand' => 'On demand']));
 
         (new OfferingType($wpService))->seed();
