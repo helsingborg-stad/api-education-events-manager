@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-17T14:49:37+00:00\n"
+"POT-Creation-Date: 2026-12-18T07:15:52+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: api-internal-events-manager\n"
@@ -144,6 +144,7 @@ msgid "E.g. Pedagogiskt center"
 msgstr ""
 
 #: source/php/AcfFields/php/offering-place.php:98
+#: source/php/AcfFields/php/organization.php:10
 msgid "Address"
 msgstr ""
 
@@ -256,6 +257,7 @@ msgid "Link"
 msgstr ""
 
 #: source/php/AcfFields/php/offering-registration.php:24
+#: source/php/AcfFields/php/organization.php:47
 msgid "Email"
 msgstr ""
 
@@ -369,6 +371,23 @@ msgstr ""
 msgid "Bookable until"
 msgstr ""
 
+#: source/php/AcfFields/php/organization.php:6
+#: source/php/Taxonomies/Organization.php:31
+msgid "Organizer"
+msgstr ""
+
+#: source/php/AcfFields/php/organization.php:30
+msgid "Url"
+msgstr ""
+
+#: source/php/AcfFields/php/organization.php:66
+msgid "Telephone"
+msgstr ""
+
+#: source/php/AcfFields/php/organization.php:86
+msgid "Contact"
+msgstr ""
+
 #: source/php/PostTypes/Offering.php:37
 msgid "Offering"
 msgstr ""
@@ -449,10 +468,6 @@ msgstr ""
 
 #: source/php/Taxonomies/OfferingType.php:43
 msgid "On demand"
-msgstr ""
-
-#: source/php/Taxonomies/Organization.php:31
-msgid "Organizer"
 msgstr ""
 
 #: source/php/Taxonomies/Participants.php:42

@@ -7,6 +7,7 @@ use InternalEventsManager\HooksRegistrar\Hookable;
 use WpService\Contracts\AddFilter;
 use WpService\Contracts\GetPostMeta;
 use WpService\Contracts\GetTerm;
+use WpService\Contracts\GetTermMeta;
 use WpService\Contracts\WpGetAttachmentUrl;
 
 /**
@@ -14,7 +15,8 @@ use WpService\Contracts\WpGetAttachmentUrl;
  *
  * Only the plugin's own fields are kept, under names that say what they
  * hold (targetGroups rather than schoolForm). Terms are given with id, slug
- * and name in the order they were chosen, select values get their label next
+ * and name in the order they were chosen, organizers also with their contact
+ * details (the same fields as in api-event-manager), select values get their label next
  * to them, the address keeps only address and coordinates, and empty values
  * are null. The stored field names are unchanged, so writing through the REST
  * API still uses them.
@@ -38,10 +40,12 @@ class FormatRestOutput implements Hookable
         'availableUntil'      => 'runsUntil',
     );
 
+    private const ORGANIZATION_FIELDS = array('address', 'url', 'email', 'telephone', 'contact');
+
     private Closure $getField;
 
     public function __construct(
-        private AddFilter&GetTerm&WpGetAttachmentUrl&GetPostMeta $wpService,
+        private AddFilter&GetTerm&GetTermMeta&WpGetAttachmentUrl&GetPostMeta $wpService,
         private string $postType,
         ?Closure $getField = null
     ) {
@@ -95,7 +99,7 @@ class FormatRestOutput implements Hookable
     }
 
     /**
-     * @return array<array{id: int, slug: string, name: string}>|null
+     * @return array<array<string, mixed>>|null
      */
     private function formatTerms(mixed $value, string $taxonomy): ?array
     {
@@ -109,11 +113,30 @@ class FormatRestOutput implements Hookable
             $term = $this->toTerm($item, $taxonomy);
 
             if ($term !== null) {
-                $terms[] = array('id' => $term->term_id, 'slug' => $term->slug, 'name' => $term->name);
+                $terms[] = $this->formatTerm($term, $taxonomy);
             }
         }
 
         return $terms;
+    }
+
+    /**
+     * @return array<string, mixed>
+     */
+    private function formatTerm(\WP_Term $term, string $taxonomy): array
+    {
+        $formatted = array('id' => $term->term_id, 'slug' => $term->slug, 'name' => $term->name);
+
+        if ($taxonomy !== 'organization') {
+            return $formatted;
+        }
+
+        foreach (self::ORGANIZATION_FIELDS as $key) {
+            $value           = $this->wpService->getTermMeta($term->term_id, $key, true);
+            $formatted[$key] = is_string($value) && $value !== '' ? $value : null;
+        }
+
+        return $formatted;
     }
 
     private function toTerm(mixed $item, string $taxonomy): ?\WP_Term

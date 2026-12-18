@@ -28,7 +28,7 @@ The remaining data are ACF fields, returned under `acf` in the REST response.
 The response is shaped to be read without the form at hand:
 
 - Fields are named after what they hold, e.g. `targetGroups` rather than the stored `schoolForm`.
-- Terms are objects with `id`, `slug` and `name`, in the order they were chosen. `offeringType` is a single object.
+- Terms are objects with `id`, `slug` and `name`, in the order they were chosen. `offeringType` is a single object. Organizers also have `address`, `url`, `email`, `telephone` and `contact`, the same fields as in api-event-manager, set on the organizer term.
 - Images are objects with `id`, `url` and `alt`.
 - Select values get their label next to them, e.g. `unit` and `unitLabel`.
 - Empty values are `null`, and so are fields the form hides, e.g. occasions on an offering on demand.

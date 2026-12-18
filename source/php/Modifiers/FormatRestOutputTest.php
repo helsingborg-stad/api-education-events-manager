@@ -8,12 +8,14 @@ use WP_Term;
 use WpService\Contracts\AddFilter;
 use WpService\Contracts\GetPostMeta;
 use WpService\Contracts\GetTerm;
+use WpService\Contracts\GetTermMeta;
 use WpService\Contracts\WpGetAttachmentUrl;
 
 class FormatRestOutputTest extends TestCase
 {
     private const FIELDS = [
         'schoolForm'                    => ['key' => 'field_iem_schoolForm', 'type' => 'taxonomy', 'taxonomy' => 'school-form'],
+        'organization'                  => ['key' => 'field_iem_organization', 'type' => 'taxonomy', 'taxonomy' => 'organization'],
         'offeringType'                  => ['key' => 'field_iem_offeringType', 'type' => 'taxonomy', 'taxonomy' => 'offering-type', 'field_type' => 'radio'],
         'onlineAttendenceUrl'           => ['key' => 'field_iem_onlineAttendenceUrl', 'type' => 'url'],
         'locationAddress'               => ['key' => 'field_iem_locationAddress', 'type' => 'google_map'],
@@ -104,6 +106,26 @@ class FormatRestOutputTest extends TestCase
         );
     }
 
+    /**
+     * @testdox gives organizers their contact details, as in api-event-manager
+     */
+    public function testFormatsOrganizerContactDetails(): void
+    {
+        static::assertSame(
+            [[
+                'id'        => 32,
+                'slug'      => 'term-32',
+                'name'      => 'Term 32',
+                'address'   => null,
+                'url'       => 'https://example.org',
+                'email'     => 'pc@example.org',
+                'telephone' => '042-10 50 00',
+                'contact'   => null,
+            ]],
+            static::format(['organization' => [32]])['organizers']
+        );
+    }
+
     private static function format(array $acf): array
     {
         $response       = new WP_REST_Response();
@@ -117,9 +139,14 @@ class FormatRestOutputTest extends TestCase
         return $modifier->format($response)->data['acf'];
     }
 
-    private static function createWpService(): AddFilter&GetTerm&WpGetAttachmentUrl&GetPostMeta
+    private static function createWpService(): AddFilter&GetTerm&GetTermMeta&WpGetAttachmentUrl&GetPostMeta
     {
-        return new class implements AddFilter, GetTerm, WpGetAttachmentUrl, GetPostMeta {
+        return new class implements AddFilter, GetTerm, GetTermMeta, WpGetAttachmentUrl, GetPostMeta {
+            public function getTermMeta(int $termId, string $key = '', bool $single = false): mixed
+            {
+                return ['url' => 'https://example.org', 'email' => 'pc@example.org', 'telephone' => '042-10 50 00', 'contact' => ''][$key] ?? '';
+            }
+
             public function wpGetAttachmentUrl(int $attachmentId = 0): string|false
             {
                 return $attachmentId === 55 ? 'https://example.org/bild.jpg' : false;

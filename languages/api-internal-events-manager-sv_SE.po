@@ -113,6 +113,7 @@ msgid "E.g. Pedagogiskt center"
 msgstr "T.ex. Pedagogiskt center"
 
 #: source/php/AcfFields/php/offering-place.php:98
+#: source/php/AcfFields/php/organization.php:10
 msgid "Address"
 msgstr "Adress"
 
@@ -225,6 +226,7 @@ msgid "Link"
 msgstr "Länk"
 
 #: source/php/AcfFields/php/offering-registration.php:24
+#: source/php/AcfFields/php/organization.php:47
 msgid "Email"
 msgstr "E-post"
 
@@ -376,6 +378,7 @@ msgstr "Digitalt"
 msgid "Limited number of seats"
 msgstr "Begränsat antal platser"
 
+#: source/php/AcfFields/php/organization.php:6
 #: source/php/Taxonomies/Organization.php:31
 msgid "Organizer"
 msgstr "Arrangör"
@@ -657,3 +660,15 @@ msgstr "Teckenspråk för hörande"
 #: source/php/Taxonomies/Subject.php:66
 msgid "Swedish as a second language"
 msgstr "Svenska som andraspråk"
+
+#: source/php/AcfFields/php/organization.php:30
+msgid "Url"
+msgstr "Webbadress"
+
+#: source/php/AcfFields/php/organization.php:66
+msgid "Telephone"
+msgstr "Telefon"
+
+#: source/php/AcfFields/php/organization.php:86
+msgid "Contact"
+msgstr "Kontaktperson"

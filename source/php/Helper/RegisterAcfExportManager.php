@@ -30,6 +30,7 @@ class RegisterAcfExportManager implements Hookable
             'offering-time'         => 'group_iem_time',
             'offering-registration' => 'group_iem_registration',
             'offering-price'        => 'group_iem_price',
+            'organization'          => 'group_iem_organization',
         ));
 
         $acfExportManager->import();
