@@ -3,11 +3,11 @@
 if (function_exists('acf_add_local_field_group')) {
     acf_add_local_field_group(array(
         'key' => 'group_iem_organization',
-        'title' => __('Organizer', 'api-internal-events-manager'),
+        'title' => __('Organizer', 'api-education-events-manager'),
         'fields' => array(
             0 => array(
                 'key' => 'field_iem_organization_address',
-                'label' => __('Address', 'api-internal-events-manager'),
+                'label' => __('Address', 'api-education-events-manager'),
                 'name' => 'address',
                 'aria-label' => '',
                 'type' => 'text',
@@ -27,7 +27,7 @@ if (function_exists('acf_add_local_field_group')) {
             ),
             1 => array(
                 'key' => 'field_iem_organization_url',
-                'label' => __('Url', 'api-internal-events-manager'),
+                'label' => __('Url', 'api-education-events-manager'),
                 'name' => 'url',
                 'aria-label' => '',
                 'type' => 'url',
@@ -44,7 +44,7 @@ if (function_exists('acf_add_local_field_group')) {
             ),
             2 => array(
                 'key' => 'field_iem_organization_email',
-                'label' => __('Email', 'api-internal-events-manager'),
+                'label' => __('Email', 'api-education-events-manager'),
                 'name' => 'email',
                 'aria-label' => '',
                 'type' => 'email',
@@ -63,7 +63,7 @@ if (function_exists('acf_add_local_field_group')) {
             ),
             3 => array(
                 'key' => 'field_iem_organization_telephone',
-                'label' => __('Telephone', 'api-internal-events-manager'),
+                'label' => __('Telephone', 'api-education-events-manager'),
                 'name' => 'telephone',
                 'aria-label' => '',
                 'type' => 'text',
@@ -83,7 +83,7 @@ if (function_exists('acf_add_local_field_group')) {
             ),
             4 => array(
                 'key' => 'field_iem_organization_contact',
-                'label' => __('Contact', 'api-internal-events-manager'),
+                'label' => __('Contact', 'api-education-events-manager'),
                 'name' => 'contact',
                 'aria-label' => '',
                 'type' => 'text',

@@ -2,8 +2,8 @@
 # This file is distributed under the MIT.
 msgid ""
 msgstr ""
-"Project-Id-Version: Internal Events Manager 2.0.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/api-internal-events-manager\n"
+"Project-Id-Version: Education Events Manager 2.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/api-education-events-manager\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
@@ -12,30 +12,30 @@ msgstr ""
 "POT-Creation-Date: 2026-12-18T07:15:52+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
-"X-Domain: api-internal-events-manager\n"
+"X-Domain: api-education-events-manager\n"
 
 #. Plugin Name of the plugin
-#: api-internal-events-manager.php
-msgid "Internal Events Manager"
+#: api-education-events-manager.php
+msgid "Education Events Manager"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: api-internal-events-manager.php
-msgid "https://github.com/helsingborg-stad/api-internal-events-manager"
+#: api-education-events-manager.php
+msgid "https://github.com/helsingborg-stad/api-education-events-manager"
 msgstr ""
 
 #. Description of the plugin
-#: api-internal-events-manager.php
-msgid "Creates an api for internal offerings such as courses, workshops and bookable activities for schools"
+#: api-education-events-manager.php
+msgid "Creates an api for education offerings such as courses, workshops and bookable activities for schools"
 msgstr ""
 
 #. Author of the plugin
-#: api-internal-events-manager.php
+#: api-education-events-manager.php
 msgid "Helsingborg Stad"
 msgstr ""
 
 #. Author URI of the plugin
-#: api-internal-events-manager.php
+#: api-education-events-manager.php
 msgid "https://github.com/helsingborg-stad"
 msgstr ""
 

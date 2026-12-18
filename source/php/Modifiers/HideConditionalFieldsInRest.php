@@ -1,9 +1,9 @@
 <?php
 
-namespace InternalEventsManager\Modifiers;
+namespace EducationEventsManager\Modifiers;
 
 use Closure;
-use InternalEventsManager\HooksRegistrar\Hookable;
+use EducationEventsManager\HooksRegistrar\Hookable;
 use WpService\Contracts\AddFilter;
 
 /**

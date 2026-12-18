@@ -1,8 +1,8 @@
 <?php
 
-namespace InternalEventsManager\Modifiers;
+namespace EducationEventsManager\Modifiers;
 
-use InternalEventsManager\HooksRegistrar\Hookable;
+use EducationEventsManager\HooksRegistrar\Hookable;
 use WpService\Contracts\AddFilter;
 
 class DisableGutenbergEditor implements Hookable

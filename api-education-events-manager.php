@@ -1,22 +1,22 @@
 <?php
 
 /**
- * Plugin Name:       Internal Events Manager
- * Plugin URI:        https://github.com/helsingborg-stad/api-internal-events-manager
- * Description:       Creates an api for internal offerings such as courses, workshops and bookable activities for schools
+ * Plugin Name:       Education Events Manager
+ * Plugin URI:        https://github.com/helsingborg-stad/api-education-events-manager
+ * Description:       Creates an api for education offerings such as courses, workshops and bookable activities for schools
  * Version:           3.1.0
  * Requires PHP:      8.2
  * Author:            Helsingborg Stad
  * Author URI:        https://github.com/helsingborg-stad
  * License:           MIT
  * License URI:       https://opensource.org/licenses/MIT
- * Text Domain:       api-internal-events-manager
+ * Text Domain:       api-education-events-manager
  * Domain Path:       /languages
  */
 
-use InternalEventsManager\App;
-use InternalEventsManager\AppConfig;
-use InternalEventsManager\HooksRegistrar\HooksRegistrar;
+use EducationEventsManager\App;
+use EducationEventsManager\AppConfig;
+use EducationEventsManager\HooksRegistrar\HooksRegistrar;
 use WpService\Implementations\NativeWpService;
 
 // Protect against direct file access
@@ -33,12 +33,12 @@ if (is_file(INTERNAL_EVENTS_MANAGER_PATH . 'vendor/autoload.php')) {
 }
 
 foreach ([
-    \InternalEventsManager\App::class,
+    \EducationEventsManager\App::class,
     \AcfExportManager\AcfExportManager::class,
     \WpService\Implementations\NativeWpService::class,
 ] as $requiredClass) {
     if (!class_exists($requiredClass)) {
-        throw new \RuntimeException('Internal Events Manager requires its Composer dependencies and autoloader.');
+        throw new \RuntimeException('Education Events Manager requires its Composer dependencies and autoloader.');
     }
 }
 

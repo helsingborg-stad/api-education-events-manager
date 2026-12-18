@@ -1,8 +1,8 @@
 <?php
 
-namespace InternalEventsManager\HooksRegistrar;
+namespace EducationEventsManager\HooksRegistrar;
 
-use InternalEventsManager\HooksRegistrar\Hookable;
+use EducationEventsManager\HooksRegistrar\Hookable;
 use PHPUnit\Framework\TestCase;
 
 class HooksRegistrarTest extends TestCase
@@ -13,7 +13,7 @@ class HooksRegistrarTest extends TestCase
     public function testRegisterCallsAddHooksOnProvidedObject()
     {
         $hookable       = $this->getHookableClass();
-        $hooksRegistrar = new \InternalEventsManager\HooksRegistrar\HooksRegistrar();
+        $hooksRegistrar = new \EducationEventsManager\HooksRegistrar\HooksRegistrar();
 
         ob_start();
         $hooksRegistrar->register($hookable);

@@ -1,6 +1,6 @@
 <?php
 
-namespace InternalEventsManager\Taxonomies;
+namespace EducationEventsManager\Taxonomies;
 
 class OfferingType extends Taxonomy
 {
@@ -28,19 +28,19 @@ class OfferingType extends Taxonomy
 
     public function getLabelSingular(): string
     {
-        return $this->wpService->__('Offering type', 'api-internal-events-manager');
+        return $this->wpService->__('Offering type', 'api-education-events-manager');
     }
 
     public function getLabelPlural(): string
     {
-        return $this->wpService->__('Offering types', 'api-internal-events-manager');
+        return $this->wpService->__('Offering types', 'api-education-events-manager');
     }
 
     public function getSeed(): array
     {
         return [
-            'scheduled' => $this->wpService->__('Upcoming dates', 'api-internal-events-manager'),
-            'on-demand' => $this->wpService->__('On demand', 'api-internal-events-manager'),
+            'scheduled' => $this->wpService->__('Upcoming dates', 'api-education-events-manager'),
+            'on-demand' => $this->wpService->__('On demand', 'api-education-events-manager'),
         ];
     }
 }

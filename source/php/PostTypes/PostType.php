@@ -1,8 +1,8 @@
 <?php
 
-namespace InternalEventsManager\PostTypes;
+namespace EducationEventsManager\PostTypes;
 
-use InternalEventsManager\HooksRegistrar\Hookable;
+use EducationEventsManager\HooksRegistrar\Hookable;
 use WpService\Contracts\__;
 use WpService\Contracts\AddAction;
 use WpService\Contracts\RegisterPostType;
@@ -40,15 +40,15 @@ abstract class PostType implements Hookable
         return[
             'name'               => $labelPlural,
             'singular_name'      => $labelSingular,
-            'add_new'            => $this->wpService->__('Add New %s', 'api-internal-events-manager'),
-            'add_new_item'       => sprintf($this->wpService->__('Add new %s', 'api-internal-events-manager'), strtolower($labelSingular)),
-            'edit_item'          => sprintf($this->wpService->__('Edit %s', 'api-internal-events-manager'), strtolower($labelSingular)),
-            'new_item'           => sprintf($this->wpService->__('New %s', 'api-internal-events-manager'), strtolower($labelSingular)),
-            'view_item'          => sprintf($this->wpService->__('View %s', 'api-internal-events-manager'), strtolower($labelSingular)),
-            'search_items'       => sprintf($this->wpService->__('Search %s', 'api-internal-events-manager'), strtolower($labelPlural)),
-            'not_found'          => sprintf($this->wpService->__('No %s found', 'api-internal-events-manager'), strtolower($labelPlural)),
-            'not_found_in_trash' => sprintf($this->wpService->__('No %s found in trash', 'api-internal-events-manager'), strtolower($labelPlural)),
-            'parent_item_colon'  => sprintf($this->wpService->__('Parent %s:', 'api-internal-events-manager'), strtolower($labelSingular)),
+            'add_new'            => $this->wpService->__('Add New %s', 'api-education-events-manager'),
+            'add_new_item'       => sprintf($this->wpService->__('Add new %s', 'api-education-events-manager'), strtolower($labelSingular)),
+            'edit_item'          => sprintf($this->wpService->__('Edit %s', 'api-education-events-manager'), strtolower($labelSingular)),
+            'new_item'           => sprintf($this->wpService->__('New %s', 'api-education-events-manager'), strtolower($labelSingular)),
+            'view_item'          => sprintf($this->wpService->__('View %s', 'api-education-events-manager'), strtolower($labelSingular)),
+            'search_items'       => sprintf($this->wpService->__('Search %s', 'api-education-events-manager'), strtolower($labelPlural)),
+            'not_found'          => sprintf($this->wpService->__('No %s found', 'api-education-events-manager'), strtolower($labelPlural)),
+            'not_found_in_trash' => sprintf($this->wpService->__('No %s found in trash', 'api-education-events-manager'), strtolower($labelPlural)),
+            'parent_item_colon'  => sprintf($this->wpService->__('Parent %s:', 'api-education-events-manager'), strtolower($labelSingular)),
             'menu_name'          => $labelPlural,
         ];
     }

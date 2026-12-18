@@ -1,6 +1,6 @@
 <?php
 
-namespace InternalEventsManager\PostTypes\Icons;
+namespace EducationEventsManager\PostTypes\Icons;
 
 class Icon
 {

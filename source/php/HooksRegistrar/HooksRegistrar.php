@@ -1,8 +1,8 @@
 <?php
 
-namespace InternalEventsManager\HooksRegistrar;
+namespace EducationEventsManager\HooksRegistrar;
 
-use InternalEventsManager\HooksRegistrar\Hookable;
+use EducationEventsManager\HooksRegistrar\Hookable;
 
 class HooksRegistrar implements HooksRegistrarInterface
 {

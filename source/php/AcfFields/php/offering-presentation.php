@@ -3,11 +3,11 @@
 if (function_exists('acf_add_local_field_group')) {
     acf_add_local_field_group(array(
         'key' => 'group_iem_presentation',
-        'title' => __('Presentation', 'api-internal-events-manager'),
+        'title' => __('Presentation', 'api-education-events-manager'),
         'fields' => array(
             0 => array(
                 'key' => 'field_iem_images',
-                'label' => __('Images', 'api-internal-events-manager'),
+                'label' => __('Images', 'api-education-events-manager'),
                 'name' => 'images',
                 'aria-label' => '',
                 'type' => 'gallery',
@@ -35,11 +35,11 @@ if (function_exists('acf_add_local_field_group')) {
             ),
             1 => array(
                 'key' => 'field_iem_video',
-                'label' => __('Video', 'api-internal-events-manager'),
+                'label' => __('Video', 'api-education-events-manager'),
                 'name' => 'video',
                 'aria-label' => '',
                 'type' => 'url',
-                'instructions' => __('Link to a video, e.g. a trailer on YouTube.', 'api-internal-events-manager'),
+                'instructions' => __('Link to a video, e.g. a trailer on YouTube.', 'api-education-events-manager'),
                 'required' => 0,
                 'conditional_logic' => 0,
                 'wrapper' => array(
@@ -48,15 +48,15 @@ if (function_exists('acf_add_local_field_group')) {
                     'id' => '',
                 ),
                 'default_value' => '',
-                'placeholder' => __('https://', 'api-internal-events-manager'),
+                'placeholder' => __('https://', 'api-education-events-manager'),
             ),
             2 => array(
                 'key' => 'field_iem_url',
-                'label' => __('External link', 'api-internal-events-manager'),
+                'label' => __('External link', 'api-education-events-manager'),
                 'name' => 'url',
                 'aria-label' => '',
                 'type' => 'url',
-                'instructions' => __('Read more about the offering.', 'api-internal-events-manager'),
+                'instructions' => __('Read more about the offering.', 'api-education-events-manager'),
                 'required' => 0,
                 'conditional_logic' => 0,
                 'wrapper' => array(
@@ -65,7 +65,7 @@ if (function_exists('acf_add_local_field_group')) {
                     'id' => '',
                 ),
                 'default_value' => '',
-                'placeholder' => __('https://', 'api-internal-events-manager'),
+                'placeholder' => __('https://', 'api-education-events-manager'),
             ),
         ),
         'location' => array(

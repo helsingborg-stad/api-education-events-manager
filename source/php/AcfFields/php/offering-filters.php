@@ -3,11 +3,11 @@
 if (function_exists('acf_add_local_field_group')) {
     acf_add_local_field_group(array(
         'key' => 'group_iem_filters',
-        'title' => __('Organizer & audience', 'api-internal-events-manager'),
+        'title' => __('Organizer & audience', 'api-education-events-manager'),
         'fields' => array(
             0 => array(
                 'key' => 'field_iem_organization',
-                'label' => __('Organizers', 'api-internal-events-manager'),
+                'label' => __('Organizers', 'api-education-events-manager'),
                 'name' => 'organization',
                 'aria-label' => '',
                 'type' => 'taxonomy',
@@ -31,11 +31,11 @@ if (function_exists('acf_add_local_field_group')) {
             ),
             1 => array(
                 'key' => 'field_iem_schoolForm',
-                'label' => __('Target groups', 'api-internal-events-manager'),
+                'label' => __('Target groups', 'api-education-events-manager'),
                 'name' => 'schoolForm',
                 'aria-label' => '',
                 'type' => 'taxonomy',
-                'instructions' => __('Adapted compulsory school and adapted upper secondary school are included in each stage.', 'api-internal-events-manager'),
+                'instructions' => __('Adapted compulsory school and adapted upper secondary school are included in each stage.', 'api-education-events-manager'),
                 'required' => 1,
                 'conditional_logic' => 0,
                 'wrapper' => array(
@@ -55,11 +55,11 @@ if (function_exists('acf_add_local_field_group')) {
             ),
             2 => array(
                 'key' => 'field_iem_audienceNote',
-                'label' => __('Target group, comment', 'api-internal-events-manager'),
+                'label' => __('Target group, comment', 'api-education-events-manager'),
                 'name' => 'audienceNote',
                 'aria-label' => '',
                 'type' => 'text',
-                'instructions' => __('Narrows down within the selected target groups. It does not replace them.', 'api-internal-events-manager'),
+                'instructions' => __('Narrows down within the selected target groups. It does not replace them.', 'api-education-events-manager'),
                 'required' => 0,
                 'conditional_logic' => 0,
                 'wrapper' => array(
@@ -69,13 +69,13 @@ if (function_exists('acf_add_local_field_group')) {
                 ),
                 'default_value' => '',
                 'maxlength' => '',
-                'placeholder' => __('E.g. Only for grade 3', 'api-internal-events-manager'),
+                'placeholder' => __('E.g. Only for grade 3', 'api-education-events-manager'),
                 'prepend' => '',
                 'append' => '',
             ),
             3 => array(
                 'key' => 'field_iem_staffRole',
-                'label' => __('Staff roles', 'api-internal-events-manager'),
+                'label' => __('Staff roles', 'api-education-events-manager'),
                 'name' => 'staffRole',
                 'aria-label' => '',
                 'type' => 'taxonomy',
@@ -99,11 +99,11 @@ if (function_exists('acf_add_local_field_group')) {
             ),
             4 => array(
                 'key' => 'field_iem_participants',
-                'label' => __('Participants', 'api-internal-events-manager'),
+                'label' => __('Participants', 'api-education-events-manager'),
                 'name' => 'participants',
                 'aria-label' => '',
                 'type' => 'taxonomy',
-                'instructions' => __('Does the offering involve students?', 'api-internal-events-manager'),
+                'instructions' => __('Does the offering involve students?', 'api-education-events-manager'),
                 'required' => 0,
                 'conditional_logic' => 0,
                 'wrapper' => array(
@@ -123,7 +123,7 @@ if (function_exists('acf_add_local_field_group')) {
             ),
             5 => array(
                 'key' => 'field_iem_subject',
-                'label' => __('Subjects and areas', 'api-internal-events-manager'),
+                'label' => __('Subjects and areas', 'api-education-events-manager'),
                 'name' => 'subject',
                 'aria-label' => '',
                 'type' => 'taxonomy',
@@ -147,7 +147,7 @@ if (function_exists('acf_add_local_field_group')) {
             ),
             6 => array(
                 'key' => 'field_iem_label',
-                'label' => __('Labels', 'api-internal-events-manager'),
+                'label' => __('Labels', 'api-education-events-manager'),
                 'name' => 'label',
                 'aria-label' => '',
                 'type' => 'taxonomy',

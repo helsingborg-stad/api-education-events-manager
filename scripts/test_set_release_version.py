@@ -9,7 +9,7 @@ class ReleaseVersionTest(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
         self.root = Path(self.temp.name)
-        self.plugin = self.root / "api-internal-events-manager.php"
+        self.plugin = self.root / "api-education-events-manager.php"
         self.plugin.write_text("<?php\n/**\n * Plugin Name: Test\n * Version:           0.1.0\n */\n")
 
     def tearDown(self):

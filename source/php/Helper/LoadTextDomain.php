@@ -1,8 +1,8 @@
 <?php
 
-namespace InternalEventsManager\Helper;
+namespace EducationEventsManager\Helper;
 
-use InternalEventsManager\HooksRegistrar\Hookable;
+use EducationEventsManager\HooksRegistrar\Hookable;
 use WpService\Contracts\AddAction;
 use WpService\Contracts\LoadPluginTextdomain;
 

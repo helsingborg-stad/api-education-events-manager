@@ -1,8 +1,8 @@
 <?php
 
-namespace InternalEventsManager\Helper;
+namespace EducationEventsManager\Helper;
 
-use InternalEventsManager\HooksRegistrar\Hookable;
+use EducationEventsManager\HooksRegistrar\Hookable;
 use WpService\Contracts\AddAction;
 
 class RegisterAcfExportManager implements Hookable
@@ -21,7 +21,7 @@ class RegisterAcfExportManager implements Hookable
         $path = defined('INTERNAL_EVENTS_MANAGER_PATH') ? constant('INTERNAL_EVENTS_MANAGER_PATH') . 'source/php/AcfFields/' : '';
 
         $acfExportManager = new \AcfExportManager\AcfExportManager();
-        $acfExportManager->setTextdomain('api-internal-events-manager');
+        $acfExportManager->setTextdomain('api-education-events-manager');
         $acfExportManager->setExportFolder($path);
         $acfExportManager->autoExport(array(
             'offering-filters'      => 'group_iem_filters',

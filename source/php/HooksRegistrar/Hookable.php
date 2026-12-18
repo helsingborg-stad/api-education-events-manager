@@ -1,6 +1,6 @@
 <?php
 
-namespace InternalEventsManager\HooksRegistrar;
+namespace EducationEventsManager\HooksRegistrar;
 
 interface Hookable
 {

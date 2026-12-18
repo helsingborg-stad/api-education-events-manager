@@ -52,9 +52,9 @@ if args[0] == 'api':
         print('HTTP 503', file=sys.stderr); sys.exit(1)
     if mode == 'new':
         print('HTTP 404', file=sys.stderr); sys.exit(1)
-    print(json.dumps({'draft': mode == 'draft', 'assets': [] if mode in ('missing', 'draft') else [{'name': 'api-internal-events-manager-1.0.8.zip'}]}))
+    print(json.dumps({'draft': mode == 'draft', 'assets': [] if mode in ('missing', 'draft') else [{'name': 'api-education-events-manager-1.0.8.zip'}]}))
 elif args[:2] == ['release', 'download']:
-    target = os.path.join(args[args.index('--dir') + 1], 'api-internal-events-manager-1.0.8.zip')
+    target = os.path.join(args[args.index('--dir') + 1], 'api-education-events-manager-1.0.8.zip')
     if mode == 'different':
         open(target, 'w').write('different')
     else:

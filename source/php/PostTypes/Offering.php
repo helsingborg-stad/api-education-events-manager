@@ -1,8 +1,8 @@
 <?php
 
-namespace InternalEventsManager\PostTypes;
+namespace EducationEventsManager\PostTypes;
 
-use InternalEventsManager\PostTypes\Icons\Icon;
+use EducationEventsManager\PostTypes\Icons\Icon;
 use WpService\Contracts\AddAction;
 use WpService\Contracts\RegisterPostType;
 use WpService\Contracts\__;
@@ -34,11 +34,11 @@ class Offering extends PostType
 
     public function getLabelSingular(): string
     {
-        return $this->wpService->__('Offering', 'api-internal-events-manager');
+        return $this->wpService->__('Offering', 'api-education-events-manager');
     }
 
     public function getLabelPlural(): string
     {
-        return $this->wpService->__('Offerings', 'api-internal-events-manager');
+        return $this->wpService->__('Offerings', 'api-education-events-manager');
     }
 }

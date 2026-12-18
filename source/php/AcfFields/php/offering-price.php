@@ -3,11 +3,11 @@
 if (function_exists('acf_add_local_field_group')) {
     acf_add_local_field_group(array(
         'key' => 'group_iem_price',
-        'title' => __('Price', 'api-internal-events-manager'),
+        'title' => __('Price', 'api-education-events-manager'),
         'fields' => array(
             0 => array(
                 'key' => 'field_iem_isFree',
-                'label' => __('Free of charge', 'api-internal-events-manager'),
+                'label' => __('Free of charge', 'api-education-events-manager'),
                 'name' => 'isFree',
                 'aria-label' => '',
                 'type' => 'true_false',
@@ -27,7 +27,7 @@ if (function_exists('acf_add_local_field_group')) {
             ),
             1 => array(
                 'key' => 'field_iem_pricesList',
-                'label' => __('Prices', 'api-internal-events-manager'),
+                'label' => __('Prices', 'api-education-events-manager'),
                 'name' => 'pricesList',
                 'aria-label' => '',
                 'type' => 'repeater',
@@ -52,12 +52,12 @@ if (function_exists('acf_add_local_field_group')) {
                 'min' => 0,
                 'max' => 0,
                 'collapsed' => '',
-                'button_label' => __('Add price', 'api-internal-events-manager'),
+                'button_label' => __('Add price', 'api-education-events-manager'),
                 'rows_per_page' => 20,
                 'sub_fields' => array(
                     0 => array(
                         'key' => 'field_iem_price',
-                        'label' => __('Price', 'api-internal-events-manager'),
+                        'label' => __('Price', 'api-education-events-manager'),
                         'name' => 'price',
                         'aria-label' => '',
                         'type' => 'number',
@@ -80,7 +80,7 @@ if (function_exists('acf_add_local_field_group')) {
                     ),
                     1 => array(
                         'key' => 'field_iem_unit',
-                        'label' => __('Unit', 'api-internal-events-manager'),
+                        'label' => __('Unit', 'api-education-events-manager'),
                         'name' => 'unit',
                         'aria-label' => '',
                         'type' => 'select',
@@ -93,11 +93,11 @@ if (function_exists('acf_add_local_field_group')) {
                             'id' => '',
                         ),
                         'choices' => array(
-                            'per_person' => __('per person', 'api-internal-events-manager'),
-                            'per_student' => __('per student', 'api-internal-events-manager'),
-                            'per_term' => __('per term', 'api-internal-events-manager'),
-                            'per_occasion' => __('per occasion', 'api-internal-events-manager'),
-                            'total' => __('total', 'api-internal-events-manager'),
+                            'per_person' => __('per person', 'api-education-events-manager'),
+                            'per_student' => __('per student', 'api-education-events-manager'),
+                            'per_term' => __('per term', 'api-education-events-manager'),
+                            'per_occasion' => __('per occasion', 'api-education-events-manager'),
+                            'total' => __('total', 'api-education-events-manager'),
                         ),
                         'default_value' => false,
                         'return_format' => 'value',
@@ -110,11 +110,11 @@ if (function_exists('acf_add_local_field_group')) {
                     ),
                     2 => array(
                         'key' => 'field_iem_priceLabel',
-                        'label' => __('Price label', 'api-internal-events-manager'),
+                        'label' => __('Price label', 'api-education-events-manager'),
                         'name' => 'priceLabel',
                         'aria-label' => '',
                         'type' => 'text',
-                        'instructions' => __('Only needed if the offering has several prices.', 'api-internal-events-manager'),
+                        'instructions' => __('Only needed if the offering has several prices.', 'api-education-events-manager'),
                         'required' => 0,
                         'conditional_logic' => 0,
                         'wrapper' => array(
@@ -124,7 +124,7 @@ if (function_exists('acf_add_local_field_group')) {
                         ),
                         'default_value' => '',
                         'maxlength' => '',
-                        'placeholder' => __('E.g. Accompanying adult', 'api-internal-events-manager'),
+                        'placeholder' => __('E.g. Accompanying adult', 'api-education-events-manager'),
                         'prepend' => '',
                         'append' => '',
                         'parent_repeater' => 'field_iem_pricesList',
@@ -133,11 +133,11 @@ if (function_exists('acf_add_local_field_group')) {
             ),
             2 => array(
                 'key' => 'field_iem_priceInfo',
-                'label' => __('Price info', 'api-internal-events-manager'),
+                'label' => __('Price info', 'api-education-events-manager'),
                 'name' => 'priceInfo',
                 'aria-label' => '',
                 'type' => 'textarea',
-                'instructions' => __('E.g. "Staff free of charge" or what is included in the price.', 'api-internal-events-manager'),
+                'instructions' => __('E.g. "Staff free of charge" or what is included in the price.', 'api-education-events-manager'),
                 'required' => 0,
                 'conditional_logic' => 0,
                 'wrapper' => array(

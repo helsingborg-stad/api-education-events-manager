@@ -1,6 +1,6 @@
 <?php
 
-namespace InternalEventsManager\Modifiers;
+namespace EducationEventsManager\Modifiers;
 
 use PHPUnit\Framework\TestCase;
 use WpService\Contracts\AddFilter;
